@@ -6,7 +6,7 @@ This is the independent V2.0 work area at `C:\Projects\xpmoai-enterprise`. V1.3 
 
 - Master instruction: copied to `documentation/XPMOAI_MASTER_DEVELOPMENT_INSTRUCTIONS.md` and SHA-256 matched to the source.
 - App snapshot provenance: copied from `C:\Projects\xpmoai-app2` at source commit `6ba4829eb979963171014786c672804eb1c0b90f`; the original working tree had 60 pre-existing status entries. The snapshot includes the approved V2.0 files and excludes source Git metadata, `.next` build cache, `node_modules`, `.env.local`, and generated cache files. The original folder remains untouched.
-- GitHub: the separate private repository is `https://github.com/ziadalbasir1/xpmoai-enterprise`. Its private visibility and owner access were confirmed. This local folder is its independent working copy.
+- GitHub: the separate private repository is `https://github.com/ziadalbasir1/xpmoai-enterprise`. Its private visibility and owner access were confirmed. The local `main` branch has sanitized baseline commit `04e4070`; the first push is still pending because this workspace could not reach GitHub. From this folder, run `git push -u origin main` in PowerShell when GitHub network access is available.
 - Runtime: not started. No isolated database or available-port evidence has been established.
 - Deployment: none.
 - Reference workbooks: latest supplied copies are in `excel/reference`; root and reference copies match by SHA-256. Their package/formula inventory is documented under `documentation/excel/`.
