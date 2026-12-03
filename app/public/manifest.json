@@ -1,0 +1,13 @@
+{
+  "name": "XPMO AI",
+  "short_name": "XPMO AI",
+  "description": "AI-powered PMO Portfolio Intelligence",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4F6228",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/logo-final.png", "sizes": "any", "type": "image/png" }
+  ]
+}

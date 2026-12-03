@@ -1,0 +1,17 @@
+{
+  "output_dir": "data-engine/output",
+  "sources": [
+    {
+      "source_id": "PROJECT_DEMO",
+      "file": "XPMOAI_30_Project_Demo_and_Registers.xlsx",
+      "path": "excel/reference/XPMOAI_30_Project_Demo_and_Registers.xlsx",
+      "root_copy": "XPMOAI_30_Project_Demo_and_Registers.xlsx"
+    },
+    {
+      "source_id": "SUPPLY_CHAIN_DEMO",
+      "file": "Supply_Chain_Integrated_Pilot_V2.xlsx",
+      "path": "excel/reference/Supply_Chain_Integrated_Pilot_V2.xlsx",
+      "root_copy": "Supply_Chain_Integrated_Pilot_V2.xlsx"
+    }
+  ]
+}

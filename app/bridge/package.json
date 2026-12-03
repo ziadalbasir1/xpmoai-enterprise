@@ -1,0 +1,14 @@
+{
+  "name": "xpmo-bridge",
+  "version": "1.0.0",
+  "description": "XPMO AI — P6 EPPM live data bridge",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mssql": "^10.0.1",
+    "cors": "^2.8.5"
+  }
+}

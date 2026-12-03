@@ -1,0 +1,462 @@
+{
+  "lang": "fr",
+  "langName": "Français",
+  "nav": {
+    "platformModules": "Modules de la plateforme",
+    "tools": "Outils",
+    "portfolioOverview": "Vue d'ensemble du portefeuille",
+    "scheduleDirectory": "Répertoire des plannings",
+    "projectIntelligence": "Intelligence projet",
+    "sCurves": "Courbes en S",
+    "riskIntelligence": "Intelligence des risques",
+    "resources": "Ressources",
+    "aiAdvisor": "Conseiller IA",
+    "uploadSchedule": "Importer un planning",
+    "snapshotManager": "Gestionnaire de snapshots",
+    "dataSource": "Source de données",
+    "liveConnection": "Connexion P6 en direct",
+    "uploadedData": "Données importées",
+    "connected": "Connecté",
+    "offlineMode": "Mode hors ligne",
+    "signOut": "Se déconnecter",
+    "language": "Langue"
+  },
+  "common": {
+    "projects": "projets",
+    "activities": "activités",
+    "dataDate": "Date de données",
+    "selectAll": "Tout sélectionner",
+    "clear": "Effacer",
+    "cancel": "Annuler",
+    "retry": "Réessayer",
+    "upload": "Importer",
+    "download": "Télécharger",
+    "view": "Voir",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "review": "Examiner",
+    "reupload": "Ré-importer",
+    "file": "Fichier",
+    "search": "Rechercher un projet...",
+    "loading": "Chargement...",
+    "noData": "Aucune donnée disponible",
+    "all": "Tous",
+    "status": "Statut",
+    "type": "Type",
+    "actions": "Actions",
+    "project": "Projet",
+    "name": "Nom",
+    "onTrack": "En cours",
+    "needsAttention": "Attention requise",
+    "atRisk": "À risque",
+    "notStarted": "Non démarré",
+    "critical": "Critique",
+    "healthy": "Sain",
+    "high": "Élevé",
+    "medium": "Moyen",
+    "low": "Faible",
+    "baseline": "Référence",
+    "update": "Mise à jour",
+    "scrollHint": "← Faites défiler horizontalement pour voir toutes les colonnes →"
+  },
+  "dashboard": {
+    "module": "Module 01",
+    "title": "VUE D'ENSEMBLE DU PORTEFEUILLE",
+    "subtitle": "projets · activités · Date de données",
+    "uploadSchedule": "↑ Importer un planning",
+    "scheduleDirectory": "Répertoire des plannings",
+    "approvedProjects": "projet approuvé",
+    "approvedProjectsPlural": "projets approuvés",
+    "demoWarning": "⚠ Données de démonstration — importez et approuvez un planning pour voir votre portefeuille réel",
+    "uploadNow": "Importer maintenant",
+    "bridgeOffline": "⚠ Bridge hors ligne — démarrez le bridge sur votre machine puis passez en mode Live",
+    "bridgeNotReachable": "⚠ Bridge inaccessible",
+    "bridgeInstructions": "Le bridge XPMO AI est inaccessible sur bridge.xpmoai.com. Assurez-vous que les deux services suivants sont actifs :",
+    "kpi": {
+      "bac": "BAC",
+      "bcwp": "BCWP (EV)",
+      "bcws": "BCWS (PV)",
+      "ac": "ACWP (AC)",
+      "eac": "EAC",
+      "spi": "SPI",
+      "cpi": "CPI",
+      "earnedValue": "Valeur acquise",
+      "plannedValue": "Valeur planifiée",
+      "actualCost": "Coût réel",
+      "forecastFinal": "Coût final prévu",
+      "schedule": "Planning",
+      "cost": "Coût"
+    },
+    "health": {
+      "title": "Santé du portefeuille",
+      "healthy": "● Sain",
+      "atRisk": "▲ À risque",
+      "critical": "▼ Critique",
+      "progress": "Avancement"
+    },
+    "budget": {
+      "title": "Intelligence budgétaire",
+      "bac": "BAC — Budget à l'achèvement",
+      "bcwp": "BCWP (EV)",
+      "bcws": "BCWS (PV)",
+      "ac": "ACWP (AC)",
+      "eac": "EAC — Coût final prévu",
+      "vac": "VAC",
+      "cv": "CV",
+      "sv": "SV",
+      "underBudget": "Sous budget",
+      "overBudget": "Dépassement budget",
+      "costVariance": "Écart de coût",
+      "scheduleVariance": "Écart de planning"
+    },
+    "performance": {
+      "title": "Indices de performance",
+      "spi": "SPI — Performance calendaire",
+      "cpi": "CPI — Performance coût",
+      "projects": "Projets",
+      "activities": "Activités"
+    },
+    "curve": {
+      "title": "Courbe de performance",
+      "cumulative": "EVM cumulatif",
+      "portfolioLevel": "Niveau portefeuille",
+      "selected": "sélectionné(s)"
+    },
+    "table": {
+      "title": "Performance des projets",
+      "clickDrill": "Cliquer sur une ligne pour le détail",
+      "selected": "sélectionné(s)",
+      "project": "Projet",
+      "dataDate": "Date de données",
+      "bac": "BAC",
+      "spi": "SPI",
+      "cpi": "CPI",
+      "dcma": "DCMA",
+      "activities": "Activités",
+      "progressCost": "Avancement / Coût",
+      "done": "réalisé",
+      "active": "actif",
+      "left": "restant",
+      "spent": "dépensé"
+    }
+  },
+  "directory": {
+    "module": "Contrôle planning",
+    "title": "RÉPERTOIRE DES PLANNINGS",
+    "subtitle": "Workflow d'approbation des références",
+    "totalFiles": "fichiers au total",
+    "uploadSchedule": "↑ Importer un planning",
+    "workflow": {
+      "upload": "Import",
+      "pending": "En attente",
+      "pmoManager": "Responsable PMO",
+      "pmoDirector": "Directeur PMO",
+      "approved": "Référence approuvée",
+      "rejectedLoop": "Rejeté → Correction planificateur → Ré-import"
+    },
+    "tabs": {
+      "pending": "En attente de révision",
+      "approved": "Approuvé",
+      "rejected": "Rejeté"
+    },
+    "empty": {
+      "pending": "Aucun fichier en attente de révision.",
+      "approved": "Aucune référence approuvée pour l'instant.",
+      "rejected": "Aucun fichier rejeté pour l'instant."
+    },
+    "uploadFirst": "Importer un planning",
+    "table": {
+      "project": "Projet",
+      "type": "Type",
+      "dataDate": "Date de données",
+      "bac": "BAC",
+      "spi": "SPI",
+      "cpi": "CPI",
+      "dcma": "DCMA",
+      "activities": "Activités",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "status": {
+      "pendingReview": "⏳ En attente",
+      "underReview": "🔍 En cours d'examen",
+      "approved": "✓ Approuvé",
+      "rejected": "✖ Rejeté"
+    },
+    "type": {
+      "baseline": "📋 Référence",
+      "update": "↻ Mise à jour"
+    },
+    "actions": {
+      "dcma": "📋 DCMA",
+      "approve": "✓ Approuver",
+      "reject": "✖ Rejeter",
+      "reupload": "↑ Ré-importer",
+      "file": "↓ Fichier"
+    },
+    "resubmission": "Resoumission du",
+    "reason": "Motif",
+    "modal": {
+      "title": "Rejeter la référence",
+      "description": "Indiquez le motif du rejet. Le planificateur pourra le consulter et soumettre une version corrigée.",
+      "placeholder": "ex. Logique manquante, violations du flottant élevé dépassant le seuil DCMA. Veuillez corriger et resoumettre.",
+      "confirm": "Confirmer le rejet",
+      "cancel": "Annuler",
+      "rejecting": "Rejet en cours…"
+    },
+    "msg": {
+      "actionFailed": "L'action a échoué."
+    }
+  },
+  "scurves": {
+    "module": "MODULE 03",
+    "title": "COURBES EN S",
+    "live": "⚡ DIRECT",
+    "uploadMode": "↑ IMPORTÉ",
+    "selectProject": "SÉLECTIONNER UN PROJET :",
+    "selectPlaceholder": "— Sélectionner un projet —",
+    "fullScreen": "⛶ Graphique plein écran",
+    "closeFullScreen": "✕ Fermer",
+    "noData": "Aucune donnée périodique disponible pour ce projet",
+    "selectFirst": "Sélectionnez un projet pour voir sa courbe en S",
+    "dataDate": "Date de données",
+    "chart": {
+      "periodicPlanned": "BCWS périodique planifié",
+      "periodicActual": "AC périodique réel",
+      "periodicPlannedShort": "BCWS (PV)",
+      "periodicActualShort": "ACWP (AC)",
+      "cumBcws": "BCWS (PV) cumulatif",
+      "cumBcwp": "BCWP (EV) cumulatif",
+      "cumAc": "ACWP (AC) cumulatif",
+      "cumBcwsShort": "BCWS (PV) cum.",
+      "cumBcwpShort": "BCWP (EV) cum.",
+      "cumAcShort": "ACWP (AC) cum.",
+      "periodic": "Périodique",
+      "cumulative": "Cumulatif"
+    },
+    "filter": {
+      "search": "🔍  Rechercher un projet...",
+      "all": "Tous",
+      "green": "Vert",
+      "amber": "Ambre",
+      "red": "Rouge"
+    },
+    "table": {
+      "project": "Projet",
+      "start": "Début",
+      "finish": "Fin",
+      "activities": "Activités",
+      "bac": "BAC",
+      "spi": "SPI",
+      "cpi": "CPI",
+      "progress": "Avancement %",
+      "status": "Statut"
+    }
+  },
+  "projects": {
+    "module": "Module 02",
+    "title": "INTELLIGENCE PROJET",
+    "tabs": {
+      "overview": "Vue d'ensemble",
+      "dcma": "DCMA",
+      "activities": "Activités",
+      "insights": "Analyses",
+      "actions": "Actions"
+    },
+    "overview": {
+      "dataDate": "Date de données",
+      "contractor": "Entrepreneur",
+      "projectManager": "Chef de projet",
+      "activities": "Activités",
+      "complete": "Terminé",
+      "active": "Actif",
+      "notStarted": "Non démarré",
+      "critical": "Critique"
+    },
+    "dcma": {
+      "title": "Évaluation DCMA du planning — 14 points",
+      "score": "Score",
+      "pass": "RÉUSSI",
+      "fail": "ÉCHOUÉ",
+      "checks": {
+        "missingLogic": "Logique manquante",
+        "negativeLags": "Décalages négatifs",
+        "highLags": "Décalages élevés (>15j)",
+        "nonFS": "Relations non FS",
+        "hardConstraints": "Contraintes rigides",
+        "highFloat": "Flottant élevé (>44j)",
+        "negativeFloat": "Flottant négatif",
+        "highDuration": "Durée élevée (>44j)",
+        "invalidDates": "Dates invalides",
+        "unresourced": "Activités sans ressources",
+        "missedActivities": "Activités manquées",
+        "criticalPath": "Chemin critique (10–15%)",
+        "cpli": "CPLI ≥ 0.95",
+        "baseline": "Référence existante / BEI"
+      }
+    },
+    "insights": {
+      "title": "Intelligence du planning",
+      "noInsights": "Aucune analyse disponible pour ce projet."
+    },
+    "actions": {
+      "title": "Actions recommandées",
+      "noActions": "Aucune action disponible pour ce projet."
+    }
+  },
+  "risk": {
+    "module": "Module 04",
+    "title": "INTELLIGENCE DES RISQUES",
+    "heatmap": {
+      "title": "Carte des risques",
+      "likelihood": "Probabilité",
+      "impact": "Impact",
+      "veryLow": "Très faible",
+      "low": "Faible",
+      "medium": "Moyen",
+      "high": "Élevé",
+      "veryHigh": "Très élevé"
+    },
+    "table": {
+      "project": "Projet",
+      "category": "Catégorie",
+      "severity": "Sévérité",
+      "description": "Description",
+      "recommendation": "Recommandation"
+    },
+    "severity": {
+      "critical": "Critique",
+      "high": "Élevé",
+      "medium": "Moyen",
+      "low": "Faible"
+    },
+    "categories": {
+      "evm": "EVM",
+      "cost": "Coût",
+      "schedule": "Planning",
+      "criticalPath": "Chemin critique",
+      "bei": "BEI",
+      "delay": "Retard",
+      "dcma": "DCMA",
+      "scheduleQuality": "Qualité du planning",
+      "dataQuality": "Qualité des données"
+    },
+    "noRisks": "Aucun risque identifié pour les projets sélectionnés.",
+    "selectProjects": "Sélectionnez des projets pour afficher l'intelligence des risques."
+  },
+  "resources": {
+    "module": "Module 05",
+    "title": "RESSOURCES",
+    "tabs": {
+      "portfolio": "Vue portefeuille",
+      "histogram": "Histogramme de charge",
+      "overAllocated": "Sur-alloués",
+      "drillDown": "Détail projet"
+    },
+    "table": {
+      "resource": "Ressource",
+      "role": "Rôle",
+      "project": "Projet",
+      "planned": "Heures planifiées",
+      "actual": "Heures réelles",
+      "remaining": "Restant",
+      "utilisation": "Utilisation %"
+    },
+    "noData": "Aucune donnée de ressource disponible.",
+    "selectProject": "Sélectionnez un projet pour le détail.",
+    "typeLabor": "Main-d'œuvre",
+    "typeEquipment": "Équipement",
+    "typeMaterial": "Matériel"
+  },
+  "advisor": {
+    "module": "Module 06",
+    "title": "CONSEILLER IA",
+    "sections": {
+      "brief": "Synthèse exécutive",
+      "urgent": "Actions urgentes",
+      "matrix": "Matrice de performance des projets",
+      "positive": "Signaux positifs"
+    },
+    "priority": {
+      "p1": "P1",
+      "p2": "P2"
+    },
+    "actionTypes": {
+      "cost": "Coût",
+      "schedule": "Planning",
+      "critical": "Chemin critique",
+      "quality": "Qualité",
+      "delay": "Retard"
+    },
+    "loading": "Analyse du portefeuille en cours...",
+    "noUrgent": "Aucune action urgente identifiée.",
+    "noPositive": "Aucun signal positif à signaler."
+  },
+  "upload": {
+    "title": "IMPORTER UN PLANNING",
+    "dropzone": "Déposez votre fichier XER, XML ou ZIP ici",
+    "or": "ou",
+    "browse": "Parcourir les fichiers",
+    "supported": "Formats acceptés : .xer · .xml · .zip",
+    "typeLabel": "Type de planning",
+    "typeBaseline": "Référence",
+    "typeUpdate": "Mise à jour d'avancement",
+    "uploading": "Importation en cours…",
+    "processing": "Traitement du planning…",
+    "success": "Planning importé avec succès",
+    "error": "Échec de l'import. Veuillez réessayer.",
+    "button": "↑ Importer",
+    "selectType": "Sélectionnez le type avant d'importer"
+  },
+  "login": {
+    "brand": {
+      "eyebrow": "Intelligence décisionnelle exécutive",
+      "headline1": "Votre portefeuille.",
+      "headline2": "Entièrement",
+      "headline3": "intelligent.",
+      "description": "Santé du portefeuille en temps réel, analyse prédictive des risques et recommandations par IA — conçues pour les dirigeants PMO de mégaprojets."
+    },
+    "availableIn": "Disponible en",
+    "welcome": "Bon retour",
+    "subtitle": "Connectez-vous à votre plateforme d'intelligence de portefeuille",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "signingIn": "Connexion…",
+    "signIn": "Se connecter à XPMO AI",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "requestAccess": "Demander l'accès",
+    "secured": "Sécurisé · La session expire dans 1 heure",
+    "poweredBy": "Propulsé par",
+    "errors": {
+      "emailNotFound": "Aucun compte associé à cette adresse e-mail.",
+      "wrongPassword": "Mot de passe incorrect. Veuillez réessayer.",
+      "databaseConnection": "Connexion à la base de données impossible. Contactez l'assistance.",
+      "accountDisabled": "Ce compte est désactivé. Contactez votre administrateur.",
+      "accountPending": "Votre inscription est en cours d'examen. Vous serez informé après son approbation.",
+      "accessExpired": "Votre accès bêta d'une heure a expiré. Contactez l'administrateur pour le renouveler.",
+      "failed": "Échec de la connexion"
+    }
+  },
+  "portfolio": {
+    "title": "GESTIONNAIRE DE SNAPSHOTS",
+    "subtitle": "Gérer les plannings importés",
+    "table": {
+      "project": "Projet",
+      "type": "Type",
+      "dataDate": "Date de données",
+      "uploaded": "Importé le",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "actions": {
+      "view": "Voir",
+      "delete": "Supprimer",
+      "compare": "Comparer"
+    },
+    "deleteConfirm": "Supprimer ce snapshot ?",
+    "deleteSuccess": "Snapshot supprimé.",
+    "noSnapshots": "Aucun snapshot pour l'instant. Importez un planning pour commencer.",
+    "upload": "↑ Importer un planning"
+  }
+}

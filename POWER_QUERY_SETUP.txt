@@ -1,0 +1,14 @@
+XPMOAI Enterprise — Power Query setup
+
+Purpose
+Create a separate Excel workbook that contains the seven Power Query queries and refreshes them from the local synthetic CSV files. The starter workbook is kept unchanged.
+
+Run it
+1. In File Explorer, open the xpmoai-enterprise folder.
+2. Double-click Create_Connected_Power_Query_Workbook.cmd.
+3. When it finishes successfully, open the connected workbook path printed in the command window. If an earlier output exists, the new file has a timestamp in its name.
+4. In Excel, use Data > Refresh All to refresh the queries later.
+
+The setup works on a temporary copy of the starter workbook, so the starter can remain open. If you changed Settings while it was open, save those changes first. The queries read the synthetic files from sample-data\exported-files. The setup reads ExportRoot from Settings and embeds that path in each query, avoiding a Power Query privacy-firewall conflict between the workbook setting and the CSV source. If you move the folder, change ExportRoot in the starter workbook and rebuild the connected copy. Keep the CSV file names and column headings unchanged. The source data is illustrative; it is not live P6, ERP, or approved contract data.
+
+If setup fails, the connected workbook is not created and the starter remains unchanged. Each retry creates a new output version when a previous connected workbook already exists, so an open output is not replaced. If you see another error, send its full text so the setup can be corrected.

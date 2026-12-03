@@ -1,0 +1,62 @@
+name: Release gates
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - feature/live-weekly-report
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-gates-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      AI_PROVIDER: none
+      NEXTAUTH_SECRET: ci-only-not-for-production
+      NEXTAUTH_URL: http://127.0.0.1:3000
+      DB_HOST: 127.0.0.1
+      DB_PORT: 3306
+      DB_NAME: ci_unavailable
+      DB_USER: ci_unavailable
+      DB_PASSWORD: ci_unavailable
+      BRIDGE_URL: http://127.0.0.1:3100
+      BRIDGE_TOKEN: ci-only-not-for-production
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Install locked bridge dependencies
+        run: npm ci --prefix bridge
+
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=high
+
+      - name: Validate Enterprise Library
+        run: npm run validate:enterprise-library
+
+      - name: TypeScript
+        run: npm run typecheck
+
+      - name: Test
+        run: npm test
+
+      - name: Production build
+        run: npm run build

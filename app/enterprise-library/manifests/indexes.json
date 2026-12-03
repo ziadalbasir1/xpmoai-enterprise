@@ -1,0 +1,14 @@
+{
+  "byId": {},
+  "byDomain": {},
+  "byApprovalStatus": {
+    "draft": [],
+    "in-review": [],
+    "approved": [],
+    "rejected": [],
+    "retired": []
+  },
+  "byIndustry": {},
+  "byCountry": {},
+  "byProjectType": {}
+}

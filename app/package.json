@@ -1,0 +1,54 @@
+{
+  "name": "xpmoai-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "validate:enterprise-library": "node scripts/validate-enterprise-library.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "adm-zip": "^0.6.0",
+    "autoprefixer": "^10.0.1",
+    "bcryptjs": "^2.4.3",
+    "clsx": "^2.1.1",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^1.24.0",
+    "mysql2": "^3.9.7",
+    "next": "^16.2.12",
+    "next-auth": "^4.24.15",
+    "pdf-parse": "^2.4.5",
+    "postcss": "^8.5.25",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "recharts": "^3.9.1",
+    "sharp": "^0.35.3",
+    "tailwind-merge": "^2.3.0",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "vitest": "^4.1.10"
+  },
+  "overrides": {
+    "brace-expansion": "5.0.9",
+    "sharp": "$sharp",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "uuid": "11.1.1",
+    "next": {
+      "postcss": "^8.5.10"
+    }
+  }
+}

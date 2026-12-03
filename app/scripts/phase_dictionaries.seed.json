@@ -1,0 +1,1328 @@
+{
+ "wbs_phase_keywords": [
+  {
+   "token": "engineering",
+   "value": "ENG"
+  },
+  {
+   "token": "eng",
+   "value": "ENG",
+   "mode": "word"
+  },
+  {
+   "token": "design",
+   "value": "ENG"
+  },
+  {
+   "token": "detailed design",
+   "value": "ENG"
+  },
+  {
+   "token": "e d",
+   "value": "ENG"
+  },
+  {
+   "token": "feed",
+   "value": "ENG",
+   "mode": "word"
+  },
+  {
+   "token": "ifc",
+   "value": "ENG",
+   "mode": "word"
+  },
+  {
+   "token": "drawings",
+   "value": "ENG"
+  },
+  {
+   "token": "basic design",
+   "value": "ENG"
+  },
+  {
+   "token": "circuitwise design",
+   "value": "ENG"
+  },
+  {
+   "token": "هندسة",
+   "value": "ENG"
+  },
+  {
+   "token": "تصميم",
+   "value": "ENG"
+  },
+  {
+   "token": "procurement",
+   "value": "PRC"
+  },
+  {
+   "token": "proc",
+   "value": "PRC",
+   "mode": "word"
+  },
+  {
+   "token": "purchase",
+   "value": "PRC"
+  },
+  {
+   "token": "supply",
+   "value": "PRC"
+  },
+  {
+   "token": "delivery of",
+   "value": "PRC"
+  },
+  {
+   "token": "material",
+   "value": "PRC"
+  },
+  {
+   "token": "equipment materials",
+   "value": "PRC"
+  },
+  {
+   "token": "vendor",
+   "value": "PRC"
+  },
+  {
+   "token": "long lead",
+   "value": "PRC"
+  },
+  {
+   "token": "fabrication",
+   "value": "PRC"
+  },
+  {
+   "token": "مشتريات",
+   "value": "PRC"
+  },
+  {
+   "token": "توريد",
+   "value": "PRC"
+  },
+  {
+   "token": "construction",
+   "value": "CON"
+  },
+  {
+   "token": "const",
+   "value": "CON",
+   "mode": "word"
+  },
+  {
+   "token": "civil",
+   "value": "CON"
+  },
+  {
+   "token": "erection",
+   "value": "CON"
+  },
+  {
+   "token": "installation",
+   "value": "CON"
+  },
+  {
+   "token": "execution",
+   "value": "CON"
+  },
+  {
+   "token": "site works",
+   "value": "CON"
+  },
+  {
+   "token": "earthworks",
+   "value": "CON"
+  },
+  {
+   "token": "roadworks",
+   "value": "CON"
+  },
+  {
+   "token": "pipeline",
+   "value": "CON"
+  },
+  {
+   "token": "إنشاءات",
+   "value": "CON"
+  },
+  {
+   "token": "تنفيذ",
+   "value": "CON"
+  },
+  {
+   "token": "تركيب",
+   "value": "CON"
+  },
+  {
+   "token": "commissioning",
+   "value": "COM"
+  },
+  {
+   "token": "testing commissioning",
+   "value": "COM"
+  },
+  {
+   "token": "t c",
+   "value": "COM"
+  },
+  {
+   "token": "testing",
+   "value": "COM"
+  },
+  {
+   "token": "start up",
+   "value": "COM"
+  },
+  {
+   "token": "energization",
+   "value": "COM"
+  },
+  {
+   "token": "handover",
+   "value": "COM"
+  },
+  {
+   "token": "تشغيل",
+   "value": "COM"
+  },
+  {
+   "token": "اختبار",
+   "value": "COM"
+  },
+  {
+   "token": "project management",
+   "value": "PMG"
+  },
+  {
+   "token": "project controls",
+   "value": "PMG"
+  },
+  {
+   "token": "management",
+   "value": "PMG"
+  },
+  {
+   "token": "planning",
+   "value": "PMG"
+  },
+  {
+   "token": "general",
+   "value": "PMG"
+  },
+  {
+   "token": "hse",
+   "value": "PMG",
+   "mode": "word"
+  },
+  {
+   "token": "إدارة",
+   "value": "PMG"
+  },
+  {
+   "token": "closeout",
+   "value": "CLO"
+  },
+  {
+   "token": "close out",
+   "value": "CLO"
+  },
+  {
+   "token": "project close",
+   "value": "CLO"
+  },
+  {
+   "token": "demobilization",
+   "value": "CLO"
+  },
+  {
+   "token": "إقفال",
+   "value": "CLO"
+  }
+ ],
+ "activity_phase_keywords": [
+  {
+   "token": "p id",
+   "value": "ENG"
+  },
+  {
+   "token": "ifc",
+   "value": "ENG",
+   "mode": "word"
+  },
+  {
+   "token": "datasheet",
+   "value": "ENG"
+  },
+  {
+   "token": "calculation",
+   "value": "ENG"
+  },
+  {
+   "token": "specification",
+   "value": "ENG"
+  },
+  {
+   "token": "3d model",
+   "value": "ENG"
+  },
+  {
+   "token": "drawing",
+   "value": "ENG"
+  },
+  {
+   "token": "design",
+   "value": "ENG"
+  },
+  {
+   "token": "study",
+   "value": "ENG"
+  },
+  {
+   "token": "soil investigation",
+   "value": "ENG"
+  },
+  {
+   "token": "survey",
+   "value": "ENG"
+  },
+  {
+   "token": "thermal resistivity",
+   "value": "ENG"
+  },
+  {
+   "token": "shop drawing",
+   "value": "PRC"
+  },
+  {
+   "token": "submittal",
+   "value": "PRC"
+  },
+  {
+   "token": "fabricat",
+   "value": "PRC",
+   "mode": "prefix"
+  },
+  {
+   "token": "vendor",
+   "value": "PRC"
+  },
+  {
+   "token": "expedit",
+   "value": "PRC",
+   "mode": "prefix"
+  },
+  {
+   "token": "delivery",
+   "value": "PRC"
+  },
+  {
+   "token": "purchase",
+   "value": "PRC"
+  },
+  {
+   "token": "transport",
+   "value": "PRC"
+  },
+  {
+   "token": "fat",
+   "value": "PRC",
+   "mode": "word"
+  },
+  {
+   "token": "concrete",
+   "value": "CON"
+  },
+  {
+   "token": "pour",
+   "value": "CON"
+  },
+  {
+   "token": "weld",
+   "value": "CON",
+   "mode": "prefix"
+  },
+  {
+   "token": "erection",
+   "value": "CON"
+  },
+  {
+   "token": "install",
+   "value": "CON",
+   "mode": "prefix"
+  },
+  {
+   "token": "cable",
+   "value": "CON"
+  },
+  {
+   "token": "excavat",
+   "value": "CON",
+   "mode": "prefix"
+  },
+  {
+   "token": "backfill",
+   "value": "CON"
+  },
+  {
+   "token": "trench",
+   "value": "CON"
+  },
+  {
+   "token": "duct bank",
+   "value": "CON"
+  },
+  {
+   "token": "directional drilling",
+   "value": "CON"
+  },
+  {
+   "token": "asphalt",
+   "value": "CON"
+  },
+  {
+   "token": "manhole",
+   "value": "CON"
+  },
+  {
+   "token": "pipe laying",
+   "value": "CON"
+  },
+  {
+   "token": "lay",
+   "value": "CON",
+   "mode": "word"
+  },
+  {
+   "token": "termination",
+   "value": "CON"
+  },
+  {
+   "token": "jointing",
+   "value": "CON"
+  },
+  {
+   "token": "grounding",
+   "value": "CON"
+  },
+  {
+   "token": "hydrotest",
+   "value": "COM"
+  },
+  {
+   "token": "loop check",
+   "value": "COM"
+  },
+  {
+   "token": "flushing",
+   "value": "COM"
+  },
+  {
+   "token": "rfsu",
+   "value": "COM",
+   "mode": "word"
+  },
+  {
+   "token": "mechanical completion",
+   "value": "COM"
+  },
+  {
+   "token": "punch",
+   "value": "COM"
+  },
+  {
+   "token": "energiz",
+   "value": "COM",
+   "mode": "prefix"
+  },
+  {
+   "token": "cable testing",
+   "value": "COM"
+  },
+  {
+   "token": "disinfection",
+   "value": "COM"
+  },
+  {
+   "token": "cctv survey",
+   "value": "COM"
+  },
+  {
+   "token": "commission",
+   "value": "COM",
+   "mode": "prefix"
+  },
+  {
+   "token": "meeting",
+   "value": "PMG"
+  },
+  {
+   "token": "report",
+   "value": "PMG"
+  },
+  {
+   "token": "mobiliz",
+   "value": "PMG",
+   "mode": "prefix"
+  },
+  {
+   "token": "training",
+   "value": "PMG"
+  },
+  {
+   "token": "safety",
+   "value": "PMG"
+  },
+  {
+   "token": "closeout",
+   "value": "CLO"
+  },
+  {
+   "token": "taking over",
+   "value": "CLO"
+  },
+  {
+   "token": "as built",
+   "value": "CLO"
+  },
+  {
+   "token": "final acceptance",
+   "value": "CLO"
+  },
+  {
+   "token": "elect work",
+   "value": "CON"
+  },
+  {
+   "token": "elect works",
+   "value": "CON"
+  },
+  {
+   "token": "mech work",
+   "value": "CON"
+  },
+  {
+   "token": "mech works",
+   "value": "CON"
+  },
+  {
+   "token": "columns",
+   "value": "CON"
+  },
+  {
+   "token": "slab",
+   "value": "CON"
+  },
+  {
+   "token": "foundation",
+   "value": "CON"
+  },
+  {
+   "token": "skeleton",
+   "value": "CON"
+  },
+  {
+   "token": "blockwork",
+   "value": "CON"
+  },
+  {
+   "token": "block wall",
+   "value": "CON"
+  },
+  {
+   "token": "block work",
+   "value": "CON"
+  },
+  {
+   "token": "joinery",
+   "value": "CON"
+  },
+  {
+   "token": "doors",
+   "value": "CON"
+  },
+  {
+   "token": "windows",
+   "value": "CON"
+  },
+  {
+   "token": "finishing",
+   "value": "CON"
+  },
+  {
+   "token": "landscape",
+   "value": "CON"
+  },
+  {
+   "token": "gate",
+   "value": "CON"
+  },
+  {
+   "token": "1st fix",
+   "value": "CON"
+  },
+  {
+   "token": "final fix",
+   "value": "CON"
+  },
+  {
+   "token": "pressure test",
+   "value": "COM"
+  },
+  {
+   "token": "purchase order",
+   "value": "PRC"
+  },
+  {
+   "token": "po",
+   "value": "PRC",
+   "mode": "word"
+  },
+  {
+   "token": "wall",
+   "value": "CON"
+  },
+  {
+   "token": "road",
+   "value": "CON"
+  },
+  {
+   "token": "finish",
+   "value": "CON"
+  },
+  {
+   "token": "project start",
+   "value": "OTH"
+  },
+  {
+   "token": "project finish",
+   "value": "OTH"
+  },
+  {
+   "token": "project completion",
+   "value": "CLO"
+  }
+ ],
+ "discipline_keywords": [
+  {
+   "token": "concrete",
+   "value": "CIV"
+  },
+  {
+   "token": "excavat",
+   "value": "CIV",
+   "mode": "prefix"
+  },
+  {
+   "token": "backfill",
+   "value": "CIV"
+  },
+  {
+   "token": "foundation",
+   "value": "CIV"
+  },
+  {
+   "token": "asphalt",
+   "value": "CIV"
+  },
+  {
+   "token": "road",
+   "value": "CIV"
+  },
+  {
+   "token": "kerb",
+   "value": "CIV"
+  },
+  {
+   "token": "duct bank",
+   "value": "CIV"
+  },
+  {
+   "token": "trench",
+   "value": "CIV"
+  },
+  {
+   "token": "pile",
+   "value": "CIV"
+  },
+  {
+   "token": "civil",
+   "value": "CIV"
+  },
+  {
+   "token": "grading",
+   "value": "CIV"
+  },
+  {
+   "token": "steel",
+   "value": "STR"
+  },
+  {
+   "token": "structural",
+   "value": "STR"
+  },
+  {
+   "token": "truss",
+   "value": "STR"
+  },
+  {
+   "token": "bridge",
+   "value": "STR"
+  },
+  {
+   "token": "culvert",
+   "value": "STR"
+  },
+  {
+   "token": "retaining",
+   "value": "STR"
+  },
+  {
+   "token": "gantry",
+   "value": "STR"
+  },
+  {
+   "token": "equipment",
+   "value": "MEC",
+   "mode": "word"
+  },
+  {
+   "token": "pump",
+   "value": "MEC"
+  },
+  {
+   "token": "compressor",
+   "value": "MEC"
+  },
+  {
+   "token": "vessel",
+   "value": "MEC"
+  },
+  {
+   "token": "hvac",
+   "value": "MEC"
+  },
+  {
+   "token": "mechanical",
+   "value": "MEC"
+  },
+  {
+   "token": "transformer installation",
+   "value": "MEC"
+  },
+  {
+   "token": "piping",
+   "value": "PIP"
+  },
+  {
+   "token": "spool",
+   "value": "PIP"
+  },
+  {
+   "token": "valve",
+   "value": "PIP"
+  },
+  {
+   "token": "tie in",
+   "value": "PIP"
+  },
+  {
+   "token": "isometric",
+   "value": "PIP"
+  },
+  {
+   "token": "sewer",
+   "value": "UTL"
+  },
+  {
+   "token": "water line",
+   "value": "UTL"
+  },
+  {
+   "token": "water pipeline",
+   "value": "UTL"
+  },
+  {
+   "token": "manhole",
+   "value": "UTL"
+  },
+  {
+   "token": "gravity line",
+   "value": "UTL"
+  },
+  {
+   "token": "lift station",
+   "value": "UTL"
+  },
+  {
+   "token": "wet utilities",
+   "value": "UTL"
+  },
+  {
+   "token": "disinfection",
+   "value": "UTL"
+  },
+  {
+   "token": "cable",
+   "value": "ELE"
+  },
+  {
+   "token": "transformer",
+   "value": "ELE"
+  },
+  {
+   "token": "switchgear",
+   "value": "ELE"
+  },
+  {
+   "token": "panel",
+   "value": "ELE"
+  },
+  {
+   "token": "lighting",
+   "value": "ELE"
+  },
+  {
+   "token": "earthing",
+   "value": "ELE"
+  },
+  {
+   "token": "grounding",
+   "value": "ELE"
+  },
+  {
+   "token": "busbar",
+   "value": "ELE"
+  },
+  {
+   "token": "electrical",
+   "value": "ELE"
+  },
+  {
+   "token": "kv",
+   "value": "ELE",
+   "mode": "word"
+  },
+  {
+   "token": "fiber optic",
+   "value": "ELE"
+  },
+  {
+   "token": "termination",
+   "value": "ELE"
+  },
+  {
+   "token": "joint",
+   "value": "ELE",
+   "mode": "prefix"
+  },
+  {
+   "token": "instrument",
+   "value": "INS",
+   "mode": "prefix"
+  },
+  {
+   "token": "loop",
+   "value": "INS"
+  },
+  {
+   "token": "dcs",
+   "value": "INS",
+   "mode": "word"
+  },
+  {
+   "token": "scada",
+   "value": "INS"
+  },
+  {
+   "token": "its",
+   "value": "INS",
+   "mode": "word"
+  },
+  {
+   "token": "bms",
+   "value": "INS",
+   "mode": "word"
+  },
+  {
+   "token": "telecommunication",
+   "value": "INS"
+  },
+  {
+   "token": "block work",
+   "value": "ARC"
+  },
+  {
+   "token": "plaster",
+   "value": "ARC"
+  },
+  {
+   "token": "tiles",
+   "value": "ARC"
+  },
+  {
+   "token": "façade",
+   "value": "ARC"
+  },
+  {
+   "token": "landscap",
+   "value": "ARC",
+   "mode": "prefix"
+  },
+  {
+   "token": "signage",
+   "value": "ARC"
+  },
+  {
+   "token": "road marking",
+   "value": "ARC"
+  },
+  {
+   "token": "safety",
+   "value": "HSE"
+  },
+  {
+   "token": "induction",
+   "value": "HSE"
+  },
+  {
+   "token": "hse",
+   "value": "HSE",
+   "mode": "word"
+  },
+  {
+   "token": "elect",
+   "value": "ELE",
+   "mode": "word"
+  },
+  {
+   "token": "mech",
+   "value": "MEC",
+   "mode": "word"
+  },
+  {
+   "token": "columns",
+   "value": "CIV"
+  },
+  {
+   "token": "slab",
+   "value": "CIV"
+  },
+  {
+   "token": "skeleton",
+   "value": "CIV"
+  },
+  {
+   "token": "blockwork",
+   "value": "ARC"
+  },
+  {
+   "token": "block wall",
+   "value": "ARC"
+  },
+  {
+   "token": "joinery",
+   "value": "ARC"
+  },
+  {
+   "token": "doors",
+   "value": "ARC"
+  },
+  {
+   "token": "windows",
+   "value": "ARC"
+  },
+  {
+   "token": "finishing",
+   "value": "ARC"
+  },
+  {
+   "token": "finishes",
+   "value": "ARC"
+  },
+  {
+   "token": "gate",
+   "value": "ARC"
+  },
+  {
+   "token": "pipes",
+   "value": "UTL"
+  },
+  {
+   "token": "transmission",
+   "value": "UTL"
+  },
+  {
+   "token": "chamber",
+   "value": "UTL"
+  },
+  {
+   "token": "pipe jacking",
+   "value": "UTL"
+  },
+  {
+   "token": "wall",
+   "value": "ARC"
+  },
+  {
+   "token": "elevator",
+   "value": "ELE"
+  },
+  {
+   "token": "gypsum",
+   "value": "CIV"
+  },
+  {
+   "token": "screed",
+   "value": "ARC"
+  },
+  {
+   "token": "partition",
+   "value": "ARC"
+  },
+  {
+   "token": "acoustic",
+   "value": "ARC"
+  },
+  {
+   "token": "paint",
+   "value": "ARC",
+   "mode": "prefix"
+  },
+  {
+   "token": "celling",
+   "value": "ARC"
+  },
+  {
+   "token": "ceiling",
+   "value": "ARC"
+  }
+ ],
+ "dtype_keywords": [
+  {
+   "token": "drawing",
+   "value": "DWG"
+  },
+  {
+   "token": "layout",
+   "value": "DWG"
+  },
+  {
+   "token": "isometric",
+   "value": "DWG"
+  },
+  {
+   "token": "calculation",
+   "value": "CALC"
+  },
+  {
+   "token": "study",
+   "value": "CALC"
+  },
+  {
+   "token": "survey",
+   "value": "CALC"
+  },
+  {
+   "token": "soil investigation",
+   "value": "CALC"
+  },
+  {
+   "token": "report",
+   "value": "CALC"
+  },
+  {
+   "token": "specification",
+   "value": "SPEC"
+  },
+  {
+   "token": "datasheet",
+   "value": "SPEC"
+  },
+  {
+   "token": "submit",
+   "value": "SUB",
+   "mode": "prefix"
+  },
+  {
+   "token": "approval",
+   "value": "SUB"
+  },
+  {
+   "token": "review",
+   "value": "SUB"
+  },
+  {
+   "token": "noc",
+   "value": "SUB",
+   "mode": "word"
+  },
+  {
+   "token": "fabricat",
+   "value": "FAB",
+   "mode": "prefix"
+  },
+  {
+   "token": "fat",
+   "value": "FAB",
+   "mode": "word"
+  },
+  {
+   "token": "deliver",
+   "value": "DLV",
+   "mode": "prefix"
+  },
+  {
+   "token": "ship",
+   "value": "DLV",
+   "mode": "word"
+  },
+  {
+   "token": "transport",
+   "value": "DLV"
+  },
+  {
+   "token": "install",
+   "value": "INST",
+   "mode": "prefix"
+  },
+  {
+   "token": "erect",
+   "value": "INST",
+   "mode": "prefix"
+  },
+  {
+   "token": "pour",
+   "value": "INST"
+  },
+  {
+   "token": "weld",
+   "value": "INST",
+   "mode": "prefix"
+  },
+  {
+   "token": "lay",
+   "value": "INST",
+   "mode": "word"
+  },
+  {
+   "token": "pull",
+   "value": "INST"
+  },
+  {
+   "token": "terminat",
+   "value": "INST",
+   "mode": "prefix"
+  },
+  {
+   "token": "construct",
+   "value": "INST",
+   "mode": "prefix"
+  },
+  {
+   "token": "backfill",
+   "value": "INST"
+  },
+  {
+   "token": "test",
+   "value": "TEST",
+   "mode": "prefix"
+  },
+  {
+   "token": "inspect",
+   "value": "TEST",
+   "mode": "prefix"
+  },
+  {
+   "token": "ndt",
+   "value": "TEST",
+   "mode": "word"
+  },
+  {
+   "token": "loop check",
+   "value": "TEST"
+  },
+  {
+   "token": "cctv",
+   "value": "TEST"
+  },
+  {
+   "token": "disinfection",
+   "value": "TEST"
+  },
+  {
+   "token": "handover",
+   "value": "HND"
+  },
+  {
+   "token": "certificate",
+   "value": "HND"
+  },
+  {
+   "token": "milestone",
+   "value": "HND"
+  },
+  {
+   "token": "1st fix",
+   "value": "INST"
+  },
+  {
+   "token": "final fix",
+   "value": "INST"
+  },
+  {
+   "token": "purchase order",
+   "value": "DLV"
+  },
+  {
+   "token": "po",
+   "value": "DLV",
+   "mode": "word"
+  }
+ ],
+ "phase_value_map": [
+  {
+   "token": "engineering",
+   "value": "ENG"
+  },
+  {
+   "token": "engineering design",
+   "value": "ENG"
+  },
+  {
+   "token": "detailed design",
+   "value": "ENG"
+  },
+  {
+   "token": "design",
+   "value": "ENG"
+  },
+  {
+   "token": "e d",
+   "value": "ENG"
+  },
+  {
+   "token": "procurement",
+   "value": "PRC"
+  },
+  {
+   "token": "procurment",
+   "value": "PRC"
+  },
+  {
+   "token": "procurement supply",
+   "value": "PRC"
+  },
+  {
+   "token": "purchase",
+   "value": "PRC"
+  },
+  {
+   "token": "supply",
+   "value": "PRC"
+  },
+  {
+   "token": "long lead",
+   "value": "PRC"
+  },
+  {
+   "token": "equipment materials",
+   "value": "PRC"
+  },
+  {
+   "token": "construction",
+   "value": "CON"
+  },
+  {
+   "token": "installation",
+   "value": "CON"
+  },
+  {
+   "token": "erection",
+   "value": "CON"
+  },
+  {
+   "token": "execution",
+   "value": "CON"
+  },
+  {
+   "token": "excution",
+   "value": "CON"
+  },
+  {
+   "token": "commissioning",
+   "value": "COM"
+  },
+  {
+   "token": "commisioning",
+   "value": "COM"
+  },
+  {
+   "token": "comissioning",
+   "value": "COM"
+  },
+  {
+   "token": "testing commissioning",
+   "value": "COM"
+  },
+  {
+   "token": "testing",
+   "value": "COM"
+  },
+  {
+   "token": "t c",
+   "value": "COM"
+  },
+  {
+   "token": "energization",
+   "value": "COM"
+  },
+  {
+   "token": "start up",
+   "value": "COM"
+  },
+  {
+   "token": "startup",
+   "value": "COM"
+  },
+  {
+   "token": "project management",
+   "value": "PMG"
+  },
+  {
+   "token": "project controls",
+   "value": "PMG"
+  },
+  {
+   "token": "preliminaries",
+   "value": "PMG"
+  },
+  {
+   "token": "general items",
+   "value": "PMG"
+  },
+  {
+   "token": "temporary works",
+   "value": "PMG"
+  },
+  {
+   "token": "contractual requirements",
+   "value": "PMG"
+  },
+  {
+   "token": "milestones",
+   "value": "OTH"
+  },
+  {
+   "token": "milestone",
+   "value": "OTH"
+  },
+  {
+   "token": "close out",
+   "value": "CLO"
+  },
+  {
+   "token": "closeout",
+   "value": "CLO"
+  }
+ ]
+}

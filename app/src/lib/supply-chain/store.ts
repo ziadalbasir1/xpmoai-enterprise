@@ -1,0 +1,5 @@
+import {mkdir,readFile,rename,writeFile} from 'node:fs/promises';import path from 'node:path';import {buildSupplyChainDemo,type SCSnapshot} from './model';
+const FILE=path.join(process.cwd(),'tmp','xpmoai-supply-chain.json');let queue=Promise.resolve();
+export async function readSupplyChain():Promise<SCSnapshot>{try{return{...buildSupplyChainDemo(),...JSON.parse(await readFile(FILE,'utf8'))}}catch{return buildSupplyChainDemo()}}
+export async function writeSupplyChain(data:SCSnapshot){queue=queue.then(async()=>{await mkdir(path.dirname(FILE),{recursive:true});const tmp=`${FILE}.${process.pid}.tmp`;await writeFile(tmp,JSON.stringify(data,null,2));await rename(tmp,FILE)});await queue}
+export async function auditSupplyChain(userId:string,action:string,recordType:string,recordId:string,details:unknown){const s=await readSupplyChain() as SCSnapshot&{audit?:unknown[]};s.audit??=[];s.audit.push({id:`AUD-${Date.now()}`,userId,action,recordType,recordId,details,at:new Date().toISOString()});await writeSupplyChain(s)}

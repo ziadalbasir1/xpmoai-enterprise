@@ -1,0 +1,462 @@
+{
+  "lang": "es",
+  "langName": "Español",
+  "nav": {
+    "platformModules": "Módulos de la plataforma",
+    "tools": "Herramientas",
+    "portfolioOverview": "Resumen del portafolio",
+    "scheduleDirectory": "Directorio de cronogramas",
+    "projectIntelligence": "Inteligencia de proyectos",
+    "sCurves": "Curvas S",
+    "riskIntelligence": "Inteligencia de riesgos",
+    "resources": "Recursos",
+    "aiAdvisor": "Asesor IA",
+    "uploadSchedule": "Subir cronograma",
+    "snapshotManager": "Gestor de instantáneas",
+    "dataSource": "Fuente de datos",
+    "liveConnection": "Conexión P6 en vivo",
+    "uploadedData": "Datos subidos",
+    "connected": "Conectado",
+    "offlineMode": "Modo sin conexión",
+    "signOut": "Cerrar sesión",
+    "language": "Idioma"
+  },
+  "common": {
+    "projects": "proyectos",
+    "activities": "actividades",
+    "dataDate": "Fecha de datos",
+    "selectAll": "Seleccionar todo",
+    "clear": "Limpiar",
+    "cancel": "Cancelar",
+    "retry": "Reintentar",
+    "upload": "Subir",
+    "download": "Descargar",
+    "view": "Ver",
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "review": "Revisar",
+    "reupload": "Volver a subir",
+    "file": "Archivo",
+    "search": "Buscar proyecto...",
+    "loading": "Cargando...",
+    "noData": "No hay datos disponibles",
+    "all": "Todos",
+    "status": "Estado",
+    "type": "Tipo",
+    "actions": "Acciones",
+    "project": "Proyecto",
+    "name": "Nombre",
+    "onTrack": "En curso",
+    "needsAttention": "Requiere atención",
+    "atRisk": "En riesgo",
+    "notStarted": "No iniciado",
+    "critical": "Crítico",
+    "healthy": "Saludable",
+    "high": "Alto",
+    "medium": "Medio",
+    "low": "Bajo",
+    "baseline": "Línea base",
+    "update": "Actualización",
+    "scrollHint": "← Deslice horizontalmente para ver todas las columnas →"
+  },
+  "dashboard": {
+    "module": "Módulo 01",
+    "title": "RESUMEN DEL PORTAFOLIO",
+    "subtitle": "proyectos · actividades · Fecha de datos",
+    "uploadSchedule": "↑ Subir cronograma",
+    "scheduleDirectory": "Directorio de cronogramas",
+    "approvedProjects": "proyecto aprobado",
+    "approvedProjectsPlural": "proyectos aprobados",
+    "demoWarning": "⚠ Datos de demostración — suba y apruebe un cronograma para ver su portafolio real",
+    "uploadNow": "Subir ahora",
+    "bridgeOffline": "⚠ Bridge fuera de línea — inicie el bridge en su máquina y cambie al modo Live",
+    "bridgeNotReachable": "⚠ Bridge inalcanzable",
+    "bridgeInstructions": "No se puede acceder al bridge XPMO AI en bridge.xpmoai.com. Asegúrese de que los siguientes servicios estén activos:",
+    "kpi": {
+      "bac": "BAC",
+      "bcwp": "BCWP (EV)",
+      "bcws": "BCWS (PV)",
+      "ac": "ACWP (AC)",
+      "eac": "EAC",
+      "spi": "SPI",
+      "cpi": "CPI",
+      "earnedValue": "Valor ganado",
+      "plannedValue": "Valor planificado",
+      "actualCost": "Costo real",
+      "forecastFinal": "Costo final previsto",
+      "schedule": "Cronograma",
+      "cost": "Costo"
+    },
+    "health": {
+      "title": "Salud del portafolio",
+      "healthy": "● Saludable",
+      "atRisk": "▲ En riesgo",
+      "critical": "▼ Crítico",
+      "progress": "Avance"
+    },
+    "budget": {
+      "title": "Inteligencia presupuestaria",
+      "bac": "BAC — Presupuesto a la conclusión",
+      "bcwp": "BCWP (EV)",
+      "bcws": "BCWS (PV)",
+      "ac": "ACWP (AC)",
+      "eac": "EAC — Costo final previsto",
+      "vac": "VAC",
+      "cv": "CV",
+      "sv": "SV",
+      "underBudget": "Bajo presupuesto",
+      "overBudget": "Sobre presupuesto",
+      "costVariance": "Variación de costo",
+      "scheduleVariance": "Variación de cronograma"
+    },
+    "performance": {
+      "title": "Índices de desempeño",
+      "spi": "SPI — Desempeño del cronograma",
+      "cpi": "CPI — Desempeño del costo",
+      "projects": "Proyectos",
+      "activities": "Actividades"
+    },
+    "curve": {
+      "title": "Curva de desempeño",
+      "cumulative": "EVM acumulado",
+      "portfolioLevel": "Nivel de portafolio",
+      "selected": "seleccionado(s)"
+    },
+    "table": {
+      "title": "Desempeño de proyectos",
+      "clickDrill": "Haga clic en una fila para el detalle",
+      "selected": "seleccionado(s)",
+      "project": "Proyecto",
+      "dataDate": "Fecha de datos",
+      "bac": "BAC",
+      "spi": "SPI",
+      "cpi": "CPI",
+      "dcma": "DCMA",
+      "activities": "Actividades",
+      "progressCost": "Avance / Costo",
+      "done": "completado",
+      "active": "activo",
+      "left": "restante",
+      "spent": "gastado"
+    }
+  },
+  "directory": {
+    "module": "Control de cronogramas",
+    "title": "DIRECTORIO DE CRONOGRAMAS",
+    "subtitle": "Flujo de aprobación de línea base",
+    "totalFiles": "archivos en total",
+    "uploadSchedule": "↑ Subir cronograma",
+    "workflow": {
+      "upload": "Subir",
+      "pending": "Pendiente de revisión",
+      "pmoManager": "Gerente PMO",
+      "pmoDirector": "Director PMO",
+      "approved": "Línea base aprobada",
+      "rejectedLoop": "Rechazado → Corrección planificador → Volver a subir"
+    },
+    "tabs": {
+      "pending": "Pendiente de revisión",
+      "approved": "Aprobado",
+      "rejected": "Rechazado"
+    },
+    "empty": {
+      "pending": "No hay archivos pendientes de revisión.",
+      "approved": "No hay líneas base aprobadas aún.",
+      "rejected": "No hay archivos rechazados aún."
+    },
+    "uploadFirst": "Subir un cronograma",
+    "table": {
+      "project": "Proyecto",
+      "type": "Tipo",
+      "dataDate": "Fecha de datos",
+      "bac": "BAC",
+      "spi": "SPI",
+      "cpi": "CPI",
+      "dcma": "DCMA",
+      "activities": "Actividades",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "status": {
+      "pendingReview": "⏳ Pendiente de revisión",
+      "underReview": "🔍 En revisión",
+      "approved": "✓ Aprobado",
+      "rejected": "✖ Rechazado"
+    },
+    "type": {
+      "baseline": "📋 Línea base",
+      "update": "↻ Actualización"
+    },
+    "actions": {
+      "dcma": "📋 DCMA",
+      "approve": "✓ Aprobar",
+      "reject": "✖ Rechazar",
+      "reupload": "↑ Volver a subir",
+      "file": "↓ Archivo"
+    },
+    "resubmission": "Reenvío del",
+    "reason": "Motivo",
+    "modal": {
+      "title": "Rechazar línea base",
+      "description": "Proporcione el motivo del rechazo. El planificador podrá verlo y volver a subir una versión corregida.",
+      "placeholder": "ej. Lógica faltante, violaciones de holgura alta exceden el umbral DCMA. Por favor corrija y vuelva a enviar.",
+      "confirm": "Confirmar rechazo",
+      "cancel": "Cancelar",
+      "rejecting": "Rechazando…"
+    },
+    "msg": {
+      "actionFailed": "La acción falló."
+    }
+  },
+  "scurves": {
+    "module": "MÓDULO 03",
+    "title": "CURVAS S",
+    "live": "⚡ EN VIVO",
+    "uploadMode": "↑ SUBIDO",
+    "selectProject": "SELECCIONAR PROYECTO:",
+    "selectPlaceholder": "— Seleccione un proyecto —",
+    "fullScreen": "⛶ Gráfico a pantalla completa",
+    "closeFullScreen": "✕ Cerrar",
+    "noData": "No hay datos periódicos disponibles para este proyecto",
+    "selectFirst": "Seleccione un proyecto para ver su curva S",
+    "dataDate": "Fecha de datos",
+    "chart": {
+      "periodicPlanned": "BCWS periódico planificado",
+      "periodicActual": "AC periódico real",
+      "periodicPlannedShort": "BCWS (PV)",
+      "periodicActualShort": "ACWP (AC)",
+      "cumBcws": "BCWS (PV) acumulado",
+      "cumBcwp": "BCWP (EV) acumulado",
+      "cumAc": "ACWP (AC) acumulado",
+      "cumBcwsShort": "BCWS (PV) acum.",
+      "cumBcwpShort": "BCWP (EV) acum.",
+      "cumAcShort": "ACWP (AC) acum.",
+      "periodic": "Periódico",
+      "cumulative": "Acumulado"
+    },
+    "filter": {
+      "search": "🔍  Buscar proyecto...",
+      "all": "Todos",
+      "green": "Verde",
+      "amber": "Ámbar",
+      "red": "Rojo"
+    },
+    "table": {
+      "project": "Proyecto",
+      "start": "Inicio",
+      "finish": "Fin",
+      "activities": "Actividades",
+      "bac": "BAC",
+      "spi": "SPI",
+      "cpi": "CPI",
+      "progress": "Avance %",
+      "status": "Estado"
+    }
+  },
+  "projects": {
+    "module": "Módulo 02",
+    "title": "INTELIGENCIA DE PROYECTOS",
+    "tabs": {
+      "overview": "Resumen",
+      "dcma": "DCMA",
+      "activities": "Actividades",
+      "insights": "Análisis",
+      "actions": "Acciones"
+    },
+    "overview": {
+      "dataDate": "Fecha de datos",
+      "contractor": "Contratista",
+      "projectManager": "Gerente de proyecto",
+      "activities": "Actividades",
+      "complete": "Completado",
+      "active": "Activo",
+      "notStarted": "No iniciado",
+      "critical": "Crítico"
+    },
+    "dcma": {
+      "title": "Evaluación DCMA del cronograma — 14 puntos",
+      "score": "Puntuación",
+      "pass": "APROBADO",
+      "fail": "FALLIDO",
+      "checks": {
+        "missingLogic": "Lógica faltante",
+        "negativeLags": "Demoras negativas",
+        "highLags": "Demoras altas (>15d)",
+        "nonFS": "Relaciones no FS",
+        "hardConstraints": "Restricciones rígidas",
+        "highFloat": "Holgura alta (>44d)",
+        "negativeFloat": "Holgura negativa",
+        "highDuration": "Duración alta (>44d)",
+        "invalidDates": "Fechas inválidas",
+        "unresourced": "Actividades sin recursos",
+        "missedActivities": "Actividades perdidas",
+        "criticalPath": "Ruta crítica (10–15%)",
+        "cpli": "CPLI ≥ 0.95",
+        "baseline": "Línea base existente / BEI"
+      }
+    },
+    "insights": {
+      "title": "Inteligencia del cronograma",
+      "noInsights": "No hay análisis disponibles para este proyecto."
+    },
+    "actions": {
+      "title": "Acciones recomendadas",
+      "noActions": "No hay acciones disponibles para este proyecto."
+    }
+  },
+  "risk": {
+    "module": "Módulo 04",
+    "title": "INTELIGENCIA DE RIESGOS",
+    "heatmap": {
+      "title": "Mapa de calor de riesgos",
+      "likelihood": "Probabilidad",
+      "impact": "Impacto",
+      "veryLow": "Muy bajo",
+      "low": "Bajo",
+      "medium": "Medio",
+      "high": "Alto",
+      "veryHigh": "Muy alto"
+    },
+    "table": {
+      "project": "Proyecto",
+      "category": "Categoría",
+      "severity": "Severidad",
+      "description": "Descripción",
+      "recommendation": "Recomendación"
+    },
+    "severity": {
+      "critical": "Crítico",
+      "high": "Alto",
+      "medium": "Medio",
+      "low": "Bajo"
+    },
+    "categories": {
+      "evm": "EVM",
+      "cost": "Costo",
+      "schedule": "Cronograma",
+      "criticalPath": "Ruta crítica",
+      "bei": "BEI",
+      "delay": "Retraso",
+      "dcma": "DCMA",
+      "scheduleQuality": "Calidad del cronograma",
+      "dataQuality": "Calidad de datos"
+    },
+    "noRisks": "No se identificaron riesgos para los proyectos seleccionados.",
+    "selectProjects": "Seleccione proyectos para ver la inteligencia de riesgos."
+  },
+  "resources": {
+    "module": "Módulo 05",
+    "title": "RECURSOS",
+    "tabs": {
+      "portfolio": "Vista de portafolio",
+      "histogram": "Histograma de carga",
+      "overAllocated": "Sobre-asignados",
+      "drillDown": "Detalle de proyecto"
+    },
+    "table": {
+      "resource": "Recurso",
+      "role": "Rol",
+      "project": "Proyecto",
+      "planned": "Horas planificadas",
+      "actual": "Horas reales",
+      "remaining": "Restante",
+      "utilisation": "Utilización %"
+    },
+    "noData": "No hay datos de recursos disponibles.",
+    "selectProject": "Seleccione un proyecto para el detalle.",
+    "typeLabor": "Mano de obra",
+    "typeEquipment": "Equipo",
+    "typeMaterial": "Material"
+  },
+  "advisor": {
+    "module": "Módulo 06",
+    "title": "ASESOR IA",
+    "sections": {
+      "brief": "Síntesis ejecutiva",
+      "urgent": "Acciones urgentes",
+      "matrix": "Matriz de desempeño de proyectos",
+      "positive": "Señales positivas"
+    },
+    "priority": {
+      "p1": "P1",
+      "p2": "P2"
+    },
+    "actionTypes": {
+      "cost": "Costo",
+      "schedule": "Cronograma",
+      "critical": "Ruta crítica",
+      "quality": "Calidad",
+      "delay": "Retraso"
+    },
+    "loading": "Analizando portafolio...",
+    "noUrgent": "No se identificaron acciones urgentes.",
+    "noPositive": "No hay señales positivas que reportar."
+  },
+  "upload": {
+    "title": "SUBIR CRONOGRAMA",
+    "dropzone": "Suelte su archivo XER, XML o ZIP aquí",
+    "or": "o",
+    "browse": "Explorar archivos",
+    "supported": "Formatos admitidos: .xer · .xml · .zip",
+    "typeLabel": "Tipo de cronograma",
+    "typeBaseline": "Línea base",
+    "typeUpdate": "Actualización de avance",
+    "uploading": "Subiendo…",
+    "processing": "Procesando cronograma…",
+    "success": "Cronograma subido exitosamente",
+    "error": "Error al subir. Por favor intente nuevamente.",
+    "button": "↑ Subir",
+    "selectType": "Seleccione el tipo antes de subir"
+  },
+  "login": {
+    "brand": {
+      "eyebrow": "Inteligencia para decisiones ejecutivas",
+      "headline1": "Su portafolio.",
+      "headline2": "Totalmente",
+      "headline3": "inteligente.",
+      "description": "Salud del portafolio en tiempo real, análisis predictivo de riesgos y recomendaciones con IA — creado para ejecutivos de PMO que gestionan megaproyectos."
+    },
+    "availableIn": "Disponible en",
+    "welcome": "Bienvenido de nuevo",
+    "subtitle": "Inicie sesión en su plataforma de inteligencia de portafolio",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "forgotPassword": "¿Olvidó su contraseña?",
+    "signingIn": "Iniciando sesión…",
+    "signIn": "Iniciar sesión en XPMO AI",
+    "noAccount": "¿No tiene una cuenta?",
+    "requestAccess": "Solicitar acceso",
+    "secured": "Seguro · La sesión vence en 1 hora",
+    "poweredBy": "Desarrollado por",
+    "errors": {
+      "emailNotFound": "No se encontró ninguna cuenta con este correo electrónico.",
+      "wrongPassword": "Contraseña incorrecta. Inténtelo de nuevo.",
+      "databaseConnection": "No se puede conectar con la base de datos. Contacte con soporte.",
+      "accountDisabled": "Esta cuenta está deshabilitada. Contacte con su administrador.",
+      "accountPending": "Su registro está en revisión. Recibirá una notificación cuando sea aprobado.",
+      "accessExpired": "Su acceso beta de una hora ha vencido. Contacte con el administrador para renovarlo.",
+      "failed": "Error de inicio de sesión"
+    }
+  },
+  "portfolio": {
+    "title": "GESTOR DE INSTANTÁNEAS",
+    "subtitle": "Gestionar cronogramas subidos",
+    "table": {
+      "project": "Proyecto",
+      "type": "Tipo",
+      "dataDate": "Fecha de datos",
+      "uploaded": "Subido el",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "actions": {
+      "view": "Ver",
+      "delete": "Eliminar",
+      "compare": "Comparar"
+    },
+    "deleteConfirm": "¿Eliminar esta instantánea?",
+    "deleteSuccess": "Instantánea eliminada.",
+    "noSnapshots": "No hay instantáneas aún. Suba un cronograma para comenzar.",
+    "upload": "↑ Subir cronograma"
+  }
+}
