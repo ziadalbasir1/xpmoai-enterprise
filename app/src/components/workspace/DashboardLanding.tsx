@@ -21,7 +21,7 @@ type PageCard = {
 }
 
 const pages: PageCard[] = [
-  { key: 'development', name: 'New Development Scenarios Analysis', stage: 'Explore and decide', purpose: 'Turn an idea or any optional evidence into comparable development scenarios, investment intelligence and a structured programme.', route: '/workspace/development', group: 'Command', accent: 'from-[#123b42] to-[#548235]', icon: <Lightbulb className="h-5 w-5" /> },
+  { key: 'development', name: 'Development Scenario Analysis', stage: 'Assess and compare', purpose: 'Review initiative inputs, compare delivery scenarios, and pass the selected WBS structure to Schedule Builder.', route: '/workspace/development', group: 'Command', accent: 'from-[#123b42] to-[#548235]', icon: <Lightbulb className="h-5 w-5" /> },
   { key: 'portfolio-command', name: 'Portfolio Command Centre', stage: 'Decide and act', purpose: 'Open the new portfolio workspace for EPS and project performance, evidence and management priorities.', route: '/workspace/portfolio', group: 'Command', accent: 'from-[#0e2841] to-[#1f4e79]', icon: <BriefcaseBusiness className="h-5 w-5" /> },
   { key: 'directory', name: 'Schedule Approval', stage: 'Find and control', purpose: 'Browse uploaded schedules, revisions, approval status and the current controlled file.', route: '/dashboard/directory', group: 'Operations', accent: 'from-[#1f4e79] to-[#47769e]', icon: <DatabaseZap className="h-5 w-5" /> },
   { key: 'upload', name: 'Upload Schedule', stage: 'Register and analyse', purpose: 'Upload a P6 schedule and continue directly into activity-code and quality analysis.', route: '/dashboard/upload', group: 'Operations', accent: 'from-[#4f6228] to-[#76933c]', icon: <Upload className="h-5 w-5" /> },

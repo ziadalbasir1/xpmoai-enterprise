@@ -80,20 +80,18 @@ export default function NewDevelopmentScenarios(){
  }
 
  return <div className="min-h-[calc(100vh-4rem)] bg-[#f3f5f2] p-4 lg:p-7">
-  <header className="overflow-hidden rounded-3xl bg-[#0b2239] text-white shadow-xl">
-   <div className="grid lg:grid-cols-[1.45fr_.7fr]">
-    <div className="relative overflow-hidden bg-gradient-to-br from-[#0b2239] via-[#123b42] to-[#416521] p-6 lg:p-9">
-     <div className="absolute -right-20 -top-24 h-64 w-64 rounded-full border border-white/10"/>
-     <div className="absolute -right-5 -top-8 h-40 w-40 rounded-full border border-white/10"/>
-     <p className="text-[10px] font-black uppercase tracking-[.24em] text-[#c4d79b]">Development · New Development Scenarios Analysis</p>
-     <h1 className="mt-4 max-w-3xl text-3xl font-black leading-tight lg:text-5xl">Turn an early idea into<br/><span className="text-[#f4c451]">decision-ready intelligence.</span></h1>
-     <p className="mt-4 max-w-2xl text-sm leading-6 text-white/65">Explore what could be delivered, how it could be structured, and which path creates the strongest outcome. Continue only as far as the decision requires.</p>
+  <header className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm lg:p-5">
+   <div className="flex flex-wrap items-center justify-between gap-4">
+    <div className="min-w-[240px] flex-1">
+     <p className="text-[10px] font-black uppercase tracking-[.16em] text-[#4f6228]">Development</p>
+     <h1 className="mt-1 text-2xl font-black leading-tight text-[#0e2841] lg:text-3xl">Scenario analysis</h1>
+     <p className="mt-2 max-w-3xl text-sm leading-5 text-slate-600">Assess the initiative, review available evidence, compare delivery options, and pass the selected structure to Schedule Builder.</p>
     </div>
-    <div className="grid grid-cols-2 gap-px bg-white/10">
-     <HeroMetric label="Planning confidence" value={confidence===null?'—':`${confidence}%`} note={confidence===null?'Awaiting analysed evidence':'Grounded in analysed evidence'}/>
-     <HeroMetric label="Evidence sources" value={String(sources.length)} note="All inputs optional"/>
-     <HeroMetric label="Scenarios" value={analysed?'3':'—'} note={analysed?'Ready to compare':'Generate when ready'}/>
-     <HeroMetric label="Current maturity" value={analysed?'Concept':'Idea'} note="Continuously refined"/>
+    <div className="grid min-w-[260px] flex-1 grid-cols-2 gap-2 lg:max-w-[560px]">
+     <HeroMetric label="Planning confidence" value={confidence===null?'—':`${confidence}%`} note={confidence===null?'No analysed evidence':'Based on analysed evidence'}/>
+     <HeroMetric label="Evidence sources" value={String(sources.length)} note="Uploaded for this review"/>
+     <HeroMetric label="Scenarios" value={analysed?'3':'—'} note={analysed?'Available to compare':'Not generated'}/>
+     <HeroMetric label="Maturity" value={analysed?'Concept':'Idea'} note="Current assessment"/>
     </div>
    </div>
   </header>
@@ -104,7 +102,7 @@ export default function NewDevelopmentScenarios(){
 
   <div className="mt-5 grid gap-5 xl:grid-cols-[1.15fr_.85fr]">
    <main className="space-y-5">
-    <Panel eyebrow="Start anywhere" title="What are you planning today?" icon={<Lightbulb className="h-5 w-5"/>} action={<span className="rounded-full bg-[#eef4e9] px-3 py-1 text-[9px] font-black uppercase text-[#4f6228]">Nothing is mandatory</span>}>
+    <Panel eyebrow="Scenario inputs" title="Planning inputs" icon={<Lightbulb className="h-5 w-5"/>} action={<span className="rounded-full bg-[#eef4e9] px-3 py-1 text-[9px] font-black uppercase text-[#4f6228]">Inputs are optional</span>}>
      <textarea value={idea} onChange={event=>setIdea(event.target.value)} rows={4} placeholder="Describe an idea, opportunity, problem or strategic initiative—or leave this blank and add any evidence you already have." className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm leading-6 text-slate-700 outline-none transition placeholder:text-slate-400 focus:border-[#76933c] focus:bg-white focus:ring-4 focus:ring-[#76933c]/10"/>
      <div className="mt-3 flex flex-wrap gap-2">{DEVELOPMENT_PLANNING_TYPES.map(planningType=>{const selected=selectedPlanningTypes.includes(planningType);return <button key={planningType} type="button" aria-pressed={selected} onClick={()=>setSelectedPlanningTypes(current=>toggleDevelopmentPlanningType(current,planningType))} className={`rounded-full border px-3 py-1.5 text-[10px] font-bold transition ${selected?'border-[#548235] bg-[#eef4e9] text-[#2d5a27] ring-2 ring-[#76933c]/15':'border-slate-200 bg-white text-slate-500 hover:border-[#76933c] hover:text-[#4f6228]'}`}>{selected&&<Check className="mr-1 inline h-3 w-3"/>}{planningType}</button>})}</div>
     </Panel>
@@ -135,7 +133,7 @@ export default function NewDevelopmentScenarios(){
    </main>
 
    <aside className="space-y-5">
-    <Panel eyebrow="Live planning model" title="AI understanding" icon={<Sparkles className="h-5 w-5"/>}>
+    <Panel eyebrow="Analysis status" title="Evidence analysis" icon={<Sparkles className="h-5 w-5"/>}>
      <div className="flex items-center gap-4 rounded-xl bg-[#eef4e9] p-4">{confidence!==null&&<div className="grid h-14 w-14 place-items-center rounded-full border-[5px] border-[#76933c] bg-white text-sm font-black text-[#2d5a27]">{confidence}%</div>}<div><b className="text-sm text-[#0e2841]">{confidence===null?'Awaiting evidence analysis':confidence<40?'Initial evidence base':'Developing confidence'}</b><p className="mt-1 text-[10px] leading-4 text-slate-500">{confidence===null?'Upload evidence to produce a grounded confidence score.':'Confidence reflects the coverage and gaps found in analysed evidence.'}</p></div></div>
      <div className="mt-3 space-y-2">{analysedSources.length?analysedSources.map(source=><div key={source.id} className="rounded-xl border border-green-200 bg-green-50/50 p-3"><div className="flex items-center justify-between gap-2"><b className="truncate text-[10px] uppercase tracking-wide text-[#4f6228]">{source.name}</b><span className="rounded bg-green-100 px-1.5 py-0.5 text-[8px] font-black text-green-700">Analysed</span></div><p className="mt-1 text-xs leading-5 text-slate-600">{Object.values(source.analysis?.findings||{}).filter(items=>items.length).length} evidence categories · {source.words||0} words · {source.analysis?.gaps.length||0} major gaps</p></div>):understanding.map(item=><div key={item.label} className="rounded-xl border border-slate-100 p-3"><div className="flex items-center justify-between gap-2"><b className="text-[10px] uppercase tracking-wide text-[#4f6228]">{item.label}</b><span className={`rounded px-1.5 py-0.5 text-[8px] font-black ${item.type==='Inferred'?'bg-blue-50 text-blue-700':item.type==='Recommended'?'bg-purple-50 text-purple-700':'bg-amber-50 text-amber-700'}`}>{item.type}</span></div><p className="mt-1 text-xs leading-5 text-slate-600">{item.value}</p></div>)}</div>
     </Panel>
@@ -145,7 +143,7 @@ export default function NewDevelopmentScenarios(){
      <p className="mt-3 text-[10px] leading-4 text-slate-400">These improve confidence but do not block scenario analysis.</p>
     </Panel>
 
-    <Panel eyebrow="Downstream outputs" title="Continue when the decision is ready" icon={<Layers3 className="h-5 w-5"/>}>
+    <Panel eyebrow="Available outputs" title="Outputs from the selected scenario" icon={<Layers3 className="h-5 w-5"/>}>
      <div className="space-y-2"><Output icon={<Map/>} title="Programme structure" note={analysed?'Ready to develop':'Available after scenario selection'}/><Output icon={<BookOpen/>} title="WBS generation" note={analysed?'Editable proposal ready below':'Uses enterprise libraries'}/><Output icon={<ShieldAlert/>} title="Cost & risk intelligence" note="Assumption-led ranges"/><Output icon={<Clock3/>} title="Schedule generation" note="Existing Create Schedule capability"/></div>
      {analysed&&<div className="mt-4 rounded-xl border border-[#76933c] bg-[#f7faf4] p-3"><div className="flex items-center justify-between gap-2"><div><b className="text-xs text-[#0e2841]">Proposed editable WBS</b><p className="mt-1 text-[9px] text-slate-500">Review names before creating the schedule. Add, rename, or remove a branch.</p></div><button type="button" onClick={()=>setWbs(items=>[...items,{id:crypto.randomUUID(),level:1,name:'New WBS branch',basis:'User added'}])} className="rounded-lg border border-[#76933c] bg-white px-2 py-1 text-[9px] font-black text-[#2d5a27]">+ Add</button></div><div className="mt-3 space-y-2">{wbs.map((item,index)=><div key={item.id} className="grid grid-cols-[24px_1fr_auto] items-center gap-2"><span className="text-[9px] font-black text-slate-400">{index+1}</span><div><input value={item.name} onChange={event=>setWbs(items=>items.map(value=>value.id===item.id?{...value,name:event.target.value}:value))} className="w-full rounded-md border border-slate-200 bg-white px-2 py-1.5 text-[10px] font-bold text-[#0e2841]"/><span className="mt-0.5 block text-[8px] text-slate-400">{item.basis}</span></div><button type="button" aria-label={`Remove ${item.name}`} onClick={()=>setWbs(items=>items.filter(value=>value.id!==item.id))} className="rounded p-1 text-slate-400 hover:bg-red-50 hover:text-red-600"><X className="h-3.5 w-3.5"/></button></div>)}</div></div>}
      <Link href={{pathname:'/workspace/schedule-builder',query:{source:'scenario',scenario:scenarios[activeScenario].name,planningTypes:planningTypesText,wbs:wbs.map(item=>item.name).join('|')}}} className="mt-4 flex items-center justify-between rounded-xl border border-[#76933c] bg-[#f2f7ed] px-4 py-3 text-xs font-black text-[#2d5a27]">Continue to Create Schedule <ArrowRight className="h-4 w-4"/></Link>
@@ -157,7 +155,7 @@ export default function NewDevelopmentScenarios(){
 }
 
 function Panel({eyebrow,title,icon,action,children}:{eyebrow:string;title:string;icon:React.ReactNode;action?:React.ReactNode;children:React.ReactNode}){return <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"><div className="mb-4 flex items-start justify-between gap-3"><div className="flex gap-3"><span className="grid h-10 w-10 place-items-center rounded-xl bg-[#eef4e9] text-[#4f6228]">{icon}</span><div><p className="text-[9px] font-black uppercase tracking-[.16em] text-[#76933c]">{eyebrow}</p><h2 className="mt-1 text-lg font-black text-[#0e2841]">{title}</h2></div></div>{action}</div>{children}</section>}
-function HeroMetric({label,value,note}:{label:string;value:string;note:string}){return <div className="flex min-h-32 flex-col justify-center bg-white/5 p-5"><span className="text-[9px] font-black uppercase tracking-wider text-white/45">{label}</span><b className="mt-2 text-2xl">{value}</b><span className="mt-1 text-[9px] text-white/40">{note}</span></div>}
+function HeroMetric({label,value,note}:{label:string;value:string;note:string}){return <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2"><span className="block text-[9px] font-black uppercase tracking-wide text-slate-500">{label}</span><b className="mt-0.5 block text-lg leading-tight text-[#172b45]">{value}</b><span className="mt-0.5 block text-[9px] text-slate-500">{note}</span></div>}
 function MiniMetric({icon,label,value}:{icon:React.ReactElement;label:string;value:string}){return <div className="rounded-lg bg-white/70 p-2"><span className="flex items-center gap-1 text-[8px] font-black uppercase text-slate-400">{icon&&<span className="[&>svg]:h-3 [&>svg]:w-3">{icon}</span>}{label}</span><b className="mt-1 block text-[10px] text-[#0e2841]">{value}</b></div>}
 function Output({icon,title,note}:{icon:React.ReactElement;title:string;note:string}){return <div className="flex items-center gap-3 rounded-xl border border-slate-100 p-3"><span className="grid h-8 w-8 place-items-center rounded-lg bg-slate-50 text-slate-500 [&>svg]:h-4 [&>svg]:w-4">{icon}</span><div className="min-w-0 flex-1"><b className="block text-xs text-[#0e2841]">{title}</b><span className="text-[9px] text-slate-400">{note}</span></div><Check className="h-4 w-4 text-slate-300"/></div>}
 function DocumentAnalysisPanel({source}:{source:Source}){
@@ -165,7 +163,7 @@ function DocumentAnalysisPanel({source}:{source:Source}){
  if(!analysis)return null
  const labels:Record<string,string>={objectives:'Objectives and intended outcomes',scope:'Scope and deliverables',schedule:'Schedule and milestones',financial:'Cost and financial information',risks:'Risks and dependencies',constraints:'Constraints and obligations',stakeholders:'Stakeholders and governance',decisions:'Options and decisions'}
  const sections=Object.entries(analysis.findings).filter(([,items])=>items.length)
- return <Panel eyebrow="Document intelligence" title={`Detailed analysis · ${source.name}`} icon={<BookOpen className="h-5 w-5"/>} action={<span className="rounded-full bg-green-100 px-3 py-1 text-[9px] font-black uppercase text-green-800">Source-based · {source.words||0} words</span>}>
+ return <Panel eyebrow="Evidence review" title={`Detailed analysis · ${source.name}`} icon={<BookOpen className="h-5 w-5"/>} action={<span className="rounded-full bg-green-100 px-3 py-1 text-[9px] font-black uppercase text-green-800">Source-based · {source.words||0} words</span>}>
   <div className="rounded-xl border border-blue-200 bg-blue-50 p-4"><p className="text-[9px] font-black uppercase tracking-wider text-blue-700">Executive summary</p><p className="mt-2 text-xs leading-6 text-slate-700">{source.summary}</p></div>
   <div className="mt-4 grid gap-3 md:grid-cols-2">{sections.map(([key,items])=><section key={key} className="rounded-xl border border-slate-200 p-4"><h3 className="text-xs font-black text-[#0e2841]">{labels[key]||key}</h3><ul className="mt-2 space-y-2">{items.map((item,index)=><li key={`${key}-${index}`} className="flex gap-2 text-[10px] leading-5 text-slate-600"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#76933c]"/>{item}</li>)}</ul></section>)}</div>
   {(analysis.numbers.length>0||analysis.dates.length>0)&&<div className="mt-4 grid gap-3 md:grid-cols-2">{analysis.numbers.length>0&&<EvidenceList title="Quantities and commercial evidence" items={analysis.numbers}/>} {analysis.dates.length>0&&<EvidenceList title="Dates and time evidence" items={analysis.dates}/>}</div>}
