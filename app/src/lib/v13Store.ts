@@ -1,7 +1,7 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { decode } from 'next-auth/jwt'
-import { cookies } from 'next/headers'
+import { cookies, headers } from 'next/headers'
 import type { NextRequest } from 'next/server'
 import { buildDemoData, type ReportingData } from './v13Demo'
 
@@ -9,6 +9,11 @@ const STORE_PATH = path.join(process.cwd(), 'tmp', 'xpmoai-v13-reporting.json')
 const COOKIE_NAMES = ['__Secure-next-auth.session-token','__Host-next-auth.session-token','next-auth.session-token']
 type LocalUser = { id: string; email: string; role: string }
 let writeQueue: Promise<void> = Promise.resolve()
+const localReviewer: LocalUser = { id: 'local-reviewer', email: 'local-reviewer@xpmoai.test', role: 'reviewer' }
+function isLoopbackHost(hostname: string) { return hostname === '127.0.0.1' || hostname === 'localhost' }
+function localReviewEnabled() {
+  return process.env.NODE_ENV === 'development' && process.env.APP_ENV === 'development' && process.env.XPMOAI_LOCAL_REVIEW === '1'
+}
 
 async function readToken(token: string | undefined): Promise<LocalUser | null> {
   if (!token || !process.env.NEXTAUTH_SECRET) return null
@@ -25,6 +30,9 @@ export async function apiV13User(req: NextRequest) {
     if (!user) return null
     return { id: String(user.id), email: user.email, role: user.role }
   }
+  // The dedicated review launcher binds Next.js to loopback and uses only
+  // synthetic demo data. Avoid a database-backed login for that local session.
+  if (localReviewEnabled() && isLoopbackHost(new URL(req.url).hostname)) return localReviewer
   for (const name of COOKIE_NAMES) {
     const user = await readToken(req.cookies.get(name)?.value)
     if (user) return user
@@ -32,6 +40,13 @@ export async function apiV13User(req: NextRequest) {
   return null
 }
 export async function serverV13User() {
+  if (localReviewEnabled()) {
+    const requestHeaders = await headers()
+    const host = requestHeaders.get('host')
+    try {
+      if (host && isLoopbackHost(new URL(`http://${host}`).hostname)) return localReviewer
+    } catch { /* fall through to the signed session check */ }
+  }
   const jar = await cookies()
   for (const name of COOKIE_NAMES) {
     const user = await readToken(jar.get(name)?.value)

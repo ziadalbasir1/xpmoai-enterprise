@@ -49,7 +49,16 @@ function getPool(): mysql.Pool {
   return global._mysqlPool;
 }
 
-export const db = getPool();
+// Delay pool creation until a query is actually made. This lets routes that
+// only need to read a signed local-review session load without database
+// credentials, while real database operations still require the full config.
+export const db: mysql.Pool = new Proxy({} as mysql.Pool, {
+  get(_target, property) {
+    const pool = getPool();
+    const value = Reflect.get(pool, property, pool);
+    return typeof value === 'function' ? value.bind(pool) : value;
+  },
+});
 
 export async function query<T = mysql.RowDataPacket>(
   sql: string,
