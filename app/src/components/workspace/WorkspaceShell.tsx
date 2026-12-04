@@ -8,11 +8,12 @@ import {signOut,useSession} from 'next-auth/react'
 import {useTheme} from '@/lib/theme-context'
 import {WORKSPACE_PAGES} from '@/lib/page-access/registry'
 type Page={key:string;route:string;label:string;description:string;category:string;icon:string;preview:boolean}
-function NavIcon({pageKey,className='h-4 w-4'}:{pageKey:string;className?:string}){const icons:Record<string,typeof LayoutDashboard>={products:LayoutDashboard,portfolio:ChartNoAxesCombined,development:Activity,'schedule-builder':FolderKanban,directory:BriefcaseBusiness,project:FolderKanban,'project-dashboard':LayoutDashboard,performance:ChartNoAxesCombined,risk:ShieldAlert,risks:ShieldAlert,weekly:ClipboardList,advisor:Activity,executive:ChartNoAxesCombined,invoicing:CircleDollarSign,decisions:ClipboardList,'central-reporting':FileSpreadsheet,'data-organizer':FileSpreadsheet,'schedule-assurance':ShieldAlert};const Icon=icons[pageKey]||LayoutDashboard;return <Icon className={className} aria-hidden="true"/>}
+function NavIcon({pageKey,className='h-4 w-4'}:{pageKey:string;className?:string}){const icons:Record<string,typeof LayoutDashboard>={products:LayoutDashboard,portfolio:ChartNoAxesCombined,development:Activity,'schedule-builder':FolderKanban,directory:BriefcaseBusiness,project:FolderKanban,'project-dashboard':LayoutDashboard,performance:ChartNoAxesCombined,risk:ShieldAlert,risks:ShieldAlert,weekly:ClipboardList,advisor:Activity,executive:ChartNoAxesCombined,invoicing:CircleDollarSign,contracts:CircleDollarSign,ipc:CircleDollarSign,retention:CircleDollarSign,claims:ShieldAlert,cashflow:CircleDollarSign,payables:FileSpreadsheet,treasury:CircleDollarSign,closeout:ClipboardList,budgets:ChartNoAxesCombined,decisions:ClipboardList,'central-reporting':FileSpreadsheet,'data-organizer':FileSpreadsheet,'schedule-assurance':ShieldAlert};const Icon=icons[pageKey]||LayoutDashboard;return <Icon className={className} aria-hidden="true"/>}
 const navigationGroups=[
  {name:'Dashboards',keys:['executive','project-dashboard']},
  {name:'Project Controls',keys:['portfolio','weekly','performance','project','risk','development','schedule-builder','supply-chain']},
  {name:'Registers & Reporting',keys:['invoicing','risks','decisions','central-reporting']},
+ {name:'Commercial & Finance',keys:['contracts','ipc','retention','claims','cashflow','payables','treasury','closeout','budgets']},
  {name:'Data & Administration',keys:['data-organizer','schedule-assurance','directory','advisor','products']},
 ]
 export default function WorkspaceShell({children}:{children:React.ReactNode}){
