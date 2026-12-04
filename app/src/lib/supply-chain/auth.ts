@@ -22,3 +22,4 @@ export async function supplyChainUser(req:NextRequest):Promise<SupplyChainUser|n
 }
 
 export function canWriteSupplyChain(user:SupplyChainUser){return['admin','reviewer'].includes(user.role)}
+

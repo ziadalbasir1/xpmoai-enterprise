@@ -180,15 +180,15 @@ export default function EnterpriseScheduleBuilder(){
   finally{setExporting(false)}
  }
 
- return <div className="min-h-[calc(100vh-4rem)] bg-[#f3f5f2] p-4 lg:p-7">
-  <header className="overflow-hidden rounded-2xl bg-gradient-to-br from-[#0e2841] via-[#183c3a] to-[#4f6228] text-white shadow-lg">
-   <div className="grid gap-6 p-6 lg:grid-cols-[1fr_auto] lg:p-8">
-    <div>
-     <p className="text-[10px] font-black uppercase tracking-[.2em] text-[#c4d79b]">Enterprise Planning Library · Schedule Builder</p>
-     <h1 className="xpmo-page-title mt-2 text-3xl font-black lg:text-4xl">Start with what you know.<br/><span className="text-[#79d4c5]">Build the rest intelligently.</span></h1>
-     <p className="xpmo-hero-copy mt-3 max-w-3xl text-sm leading-6 text-white/70">Bring a draft XER, Excel schedule, BOQ, or contract when available—or skip the documents and enter the essential project data. Every intelligence feature is optional, and the original quick-create process remains available.</p>
+ return <div className="min-h-[calc(100vh-4rem)] bg-[#f3f5f2] p-3 lg:p-5">
+  <header className="mb-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm lg:p-5">
+   <div className="flex flex-wrap items-center justify-between gap-4">
+    <div className="min-w-[260px] flex-1">
+     <p className="text-[10px] font-black uppercase tracking-[.16em] text-[#4f6228]">Project controls</p>
+     <h1 className="xpmo-page-title mt-1 text-2xl font-black text-[#0e2841] lg:text-3xl">Schedule Builder</h1>
+     <p className="xpmo-hero-copy mt-2 max-w-3xl text-sm leading-5 text-slate-600">Create a starter schedule from project details, an XER, an Excel schedule, a BOQ, or contract requirements. Use reference files only when available.</p>
     </div>
-    <div className="grid grid-cols-2 gap-2 self-end">
+    <div className="grid grid-cols-2 gap-2 self-center lg:min-w-[390px]">
      <Metric label="WBS nodes" value={String(wbsCount)}/>
      <Metric label="Activities" value={String(activities.length)}/>
      <Metric label="Reference files" value={String(attachedCount)}/>
@@ -199,7 +199,7 @@ export default function EnterpriseScheduleBuilder(){
 
   {scenarioWbs.length>0&&!evidenceSchedule&&<section className="mt-5 rounded-xl border border-[#76933c] bg-[#eef4e9] p-4"><div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-[10px] font-black uppercase tracking-[.15em] text-[#4f6228]">Scenario Analysis handoff</p><h2 className="mt-1 text-sm font-black text-[#0e2841]">{scenarioName}</h2><p className="mt-1 text-xs text-slate-600">The scenario supplies {scenarioWbs.length} parent WBS branches. <b>{family.family}</b> supplies {scenarioTemplates.length} detailed typical activities mapped beneath them until stronger source evidence is attached.</p></div><button type="button" onClick={()=>{setScenarioName('');setScenarioWbs([]);setSelected(family.templates.map(item=>item.id))}} className="rounded-lg border border-[#76933c] bg-white px-3 py-2 text-[10px] font-black text-[#2d5a27]">Use library template only</button></div><div className="mt-3 grid gap-2 md:grid-cols-2">{scenarioWbs.map((name,index)=>{const count=scenarioTemplates.filter(item=>item.wbsId===`SCN-WBS-${String(index+1).padStart(3,'0')}`).length;return <div key={`${name}-${index}`} className="rounded-lg bg-white p-3"><div className="text-[9px] font-black uppercase text-[#4f6228]">WBS {index+1} · {count} typical activities</div><div className="mt-1 text-xs font-black text-[#0e2841]">{name}</div><div className="mt-1 text-[9px] text-slate-500">Scenario branch → archetype work packages → typical activities</div></div>})}</div></section>}
 
-  <Card title="1 · Optional project intelligence" className="mt-5" right={<span className="rounded-full bg-[#eef4e9] px-3 py-1 text-[10px] font-black uppercase tracking-wide text-[#4f6228]">Optional · skip anytime</span>}>
+  <Card title="1 · Reference files" className="mt-5" right={<span className="rounded-full bg-[#eef4e9] px-3 py-1 text-[10px] font-black uppercase tracking-wide text-[#4f6228]">Optional · use if available</span>}>
    <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
     {SOURCE_OPTIONS.map(source=>{
      const file=sourceFiles[source.id],Icon=source.icon==='sheet'?FileSpreadsheet:FileText
@@ -211,7 +211,7 @@ export default function EnterpriseScheduleBuilder(){
    </div>
    <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl bg-[#f7f8f6] px-4 py-3">
     <div className="flex items-center gap-2 text-xs text-slate-600"><Sparkles className="h-4 w-4 text-[#76933c]"/>{sourceMessage||'No document is required. Manual information below is enough to create a starter schedule.'}</div>
-    <div className="text-[10px] font-bold text-slate-400">{evidenceSchedule?'Submitted XER governs the schedule structure.':'Files are optional; attached evidence takes precedence.'}</div>
+    <div className="text-[10px] font-bold text-slate-400">{evidenceSchedule?'Submitted XER governs the schedule structure.':'Uploaded files take precedence over manual inputs.'}</div>
    </div>
   </Card>
 
@@ -248,7 +248,7 @@ export default function EnterpriseScheduleBuilder(){
    </aside>
 
    <main className="space-y-5">
-    <Card title="4 · Optional workflow intelligence" right={<span className="text-xs font-bold text-slate-400">{selectedWorkflows.length} packages added</span>}>
+    <Card title="4 · Workflow templates" right={<span className="text-xs font-bold text-slate-400">{selectedWorkflows.length} packages added</span>}>
      <p className="mb-3 text-xs leading-5 text-slate-500">Add only the business workflows relevant to this project. All packages start unchecked and can be removed at any time.</p>
      <div className="grid gap-3 lg:grid-cols-2">{OPTIONAL_WORKFLOW_PACKAGES.map(item=>{
       const active=selectedWorkflows.includes(item.id)
@@ -278,5 +278,5 @@ export default function EnterpriseScheduleBuilder(){
 
 function Card({title,right,children,className=''}:{title:string;right?:React.ReactNode;children:React.ReactNode;className?:string}){return <section className={`xpmo-section-card rounded-2xl border border-slate-200 bg-white p-4 shadow-sm ${className}`}><div className="xpmo-section-header mb-3 flex items-center justify-between gap-3"><h2 className="text-xs font-black uppercase tracking-[.13em] text-[#4f6228]">{title}</h2>{right}</div>{children}</section>}
 function Field({label,children}:{label:string;children:React.ReactNode}){return <label className="mb-3 block"><span className="mb-1.5 block text-[10px] font-black uppercase tracking-wider text-slate-400">{label}</span>{children}</label>}
-function Metric({label,value}:{label:string;value:string}){return <div className="min-w-28 rounded-xl border border-white/10 bg-white/5 p-3"><div className="text-[9px] font-black uppercase tracking-wider text-white/45">{label}</div><div className="mt-1 text-sm font-black text-white">{value}</div></div>}
+function Metric({label,value}:{label:string;value:string}){return <div className="min-w-28 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2"><div className="text-[9px] font-black uppercase tracking-wide text-slate-500">{label}</div><div className="mt-1 text-sm font-black text-[#172b45]">{value}</div></div>}
 function Summary({label,value}:{label:string;value:string}){return <div className="rounded-lg bg-slate-50 p-3"><div className="text-[9px] font-black uppercase tracking-wider text-slate-400">{label}</div><div className="mt-1 text-xs font-black text-[#0e2841]">{value}</div></div>}

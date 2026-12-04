@@ -1,12 +1,8 @@
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
-import path from 'node:path'
 import type { DemoProject } from './v13Demo'
 import { buildDemoData } from './v13Demo'
 import type { FinanceDomain, FinanceRegisterRecord } from './financeRegisterSchema'
 
-const STORE_PATH = path.join(process.cwd(), 'tmp', 'xpmoai-finance-registers.json')
 const REPORTING_DATE = '2026-12-02'
-let writeQueue: Promise<void> = Promise.resolve()
 
 function makeRecord(domain: FinanceDomain, project: DemoProject, recordId: string, fields: Record<string, string>): FinanceRegisterRecord {
   return { id: `SYN-${domain}-${recordId}`, domain, projectId: project.projectId, recordId, reportingDate: REPORTING_DATE, dataDate: REPORTING_DATE, sourceSystem: 'DEMO', evidenceReference: 'SYNTHETIC DEMONSTRATION RECORD — not a source document', createdAt: `${REPORTING_DATE}T00:00:00.000Z`, createdBy: 'Synthetic demonstration data', fields: { CurrencyCode: project.currency || 'AUD', ...fields } }
@@ -64,21 +60,5 @@ function buildFinanceDemoRecords(): FinanceRegisterRecord[] {
 const demoRecords = buildFinanceDemoRecords()
 
 export async function readFinanceRegisters(): Promise<FinanceRegisterRecord[]> {
-  let stored: FinanceRegisterRecord[] = []
-  try {
-    const parsed = JSON.parse(await readFile(STORE_PATH, 'utf8')) as FinanceRegisterRecord[]
-    if (Array.isArray(parsed)) stored = parsed
-  } catch { /* A missing local store is expected on first run. */ }
-  const storedIds = new Set(stored.map(row => row.id))
-  return [...demoRecords.filter(row => !storedIds.has(row.id)), ...stored]
-}
-
-export async function writeFinanceRegisters(records: FinanceRegisterRecord[]) {
-  writeQueue = writeQueue.then(async () => {
-    await mkdir(path.dirname(STORE_PATH), { recursive: true })
-    const target = `${STORE_PATH}.${process.pid}.tmp`
-    await writeFile(target, JSON.stringify(records, null, 2), 'utf8')
-    await rename(target, STORE_PATH)
-  })
-  await writeQueue
+  return demoRecords.map(record => ({ ...record, fields: { ...record.fields } }))
 }

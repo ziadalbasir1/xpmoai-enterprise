@@ -53,6 +53,9 @@ export async function GET(req: NextRequest) {
       WHERE snapshot_id=? AND source <> 'review_queue' ORDER BY task_code`, [snapshotId])
     if (!classified.length) return NextResponse.json({ error: 'No approved classifications found.' }, { status: 409 })
 
+    if (!process.env.BRIDGE_URL || !process.env.BRIDGE_TOKEN) {
+      return NextResponse.json({ error: 'Live P6 Bridge is not configured.' }, { status: 503 })
+    }
     const live = await globalCodeTypes(); const liveTypes = new Map<string, any>()
     for (const item of live.types) {
       if (!TYPE_NAMES.includes(item.actv_code_type as any)) continue
