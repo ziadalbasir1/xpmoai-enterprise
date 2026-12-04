@@ -75,7 +75,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
               style={{ background: 'linear-gradient(135deg, #4a7c3f, #2d5a27)' }}>X</div>
           ) : (
             <Image
-              src="/logo-final.png"
+              src="/xpmoai-brand-2027.png"
               alt="XPMO AI"
               width={130}
               height={47}

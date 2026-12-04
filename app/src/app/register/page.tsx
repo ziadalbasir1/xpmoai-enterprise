@@ -62,7 +62,7 @@ export default function RegisterPage() {
     return (
       <div className="min-h-screen flex items-center justify-center p-8" style={{ background: 'var(--surface-0)' }}>
         <div className="w-full max-w-md text-center">
-          <Image src="/logo-final.png" alt="XPMO AI" width={200} height={72} style={{ objectFit: 'contain', margin: '0 auto 2rem' }} priority />
+          <Image src="/xpmoai-brand-2027.png" alt="XPMO AI" width={200} height={72} style={{ objectFit: 'contain', margin: '0 auto 2rem' }} priority />
           <div className="rounded-2xl p-10" style={{ background: 'var(--surface-1)', border: '1px solid var(--border)' }}>
             {success.approved ? (
               <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl"
@@ -117,7 +117,7 @@ export default function RegisterPage() {
           style={{ background: 'radial-gradient(circle, #3a7232, transparent)' }} />
 
         <div className="relative z-10">
-          <Image src="/logo-final.png" alt="XPMO AI" width={280} height={100} style={{ objectFit: 'contain', objectPosition: 'left' }} priority />
+          <Image src="/xpmoai-brand-2027.png" alt="XPMO AI" width={280} height={100} style={{ objectFit: 'contain', objectPosition: 'left' }} priority />
           <div className="text-xs mt-2" style={{ color: 'rgba(255,255,255,0.45)' }}>by ZALBASIREPPM PTY LTD</div>
         </div>
 
@@ -157,7 +157,7 @@ export default function RegisterPage() {
         <div className="w-full max-w-md py-8">
 
           <div className="lg:hidden mb-10">
-            <Image src="/logo-final.png" alt="XPMO AI" width={200} height={72} style={{ objectFit: 'contain', objectPosition: 'left' }} priority />
+            <Image src="/xpmoai-brand-2027.png" alt="XPMO AI" width={200} height={72} style={{ objectFit: 'contain', objectPosition: 'left' }} priority />
           </div>
 
           <div className="mb-8">
