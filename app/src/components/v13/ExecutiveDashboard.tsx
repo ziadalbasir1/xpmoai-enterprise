@@ -46,7 +46,7 @@ export default function ExecutiveDashboard({data,mode,view,userRole,onModeChange
  return <div className="v13-dashboard w-full bg-[#f5f5f7] px-2 pb-2 pt-1 text-[#172033] sm:px-3 lg:px-4">
   <div className="mx-auto w-full max-w-[1680px]">
    <header className="mb-1.5 flex flex-wrap items-center justify-between gap-1.5 border-b border-[#d9dce3] pb-1.5 pl-11 sm:pl-0">
-    <div className="flex min-w-0 items-center gap-2"><div className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#f8e9ee] text-[#8a1538]"><Layers3 className="h-4 w-4"/></div><div><p className="text-[9px] font-black uppercase tracking-[.2em] text-[#237B8B]">Decision Making Credibility</p><h1 className="text-lg font-black tracking-tight text-[#821337] sm:text-xl">Portfolio &amp; Project Executive Dashboard</h1></div></div>
+    <div className="flex min-w-0 items-center gap-2"><div className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#f8e9ee] text-[#8a1538]"><Layers3 className="h-4 w-4"/></div><div><h1 className="text-lg font-black tracking-tight text-[#821337] sm:text-xl">Portfolio &amp; Project Executive Dashboard</h1></div></div>
     <div className="flex flex-wrap items-center gap-1.5">
      <div className="flex rounded-xl border border-[#c9ced8] bg-white p-1 shadow-sm">
       <Link href="/workspace/executive" className={`rounded-lg px-2.5 py-1.5 text-xs font-extrabold ${projectView ? 'text-[#293147]' : 'bg-[#8a1538] text-white'}`}>Portfolio View</Link>
