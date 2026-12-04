@@ -47,3 +47,4 @@ function Table({headers,rows}:{headers:string[];rows:(string|number)[][]}){
   <div className="border-t bg-white p-2 text-[10px] text-slate-500">{filtered.length>250?`Showing first 250 of ${filtered.length} matching rows. Export workbook for the full register.`:`Showing ${filtered.length} matching rows. Export workbook for the full register.`}</div>
  </div>
 }
+
