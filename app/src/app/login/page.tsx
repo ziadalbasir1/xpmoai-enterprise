@@ -52,7 +52,7 @@ export default function LoginPage() {
         {/* Upper — Logo */}
         <div className="relative z-10 flex flex-col items-start justify-center lg:min-h-[33vh]">
           <Image
-            src="/logo-final.png"
+            src="/xpmoai-brand-2027.png"
             alt="XPMO AI"
             width={420}
             height={150}

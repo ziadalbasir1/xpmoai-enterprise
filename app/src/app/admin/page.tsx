@@ -214,7 +214,7 @@ export default function AdminPage() {
       <div style={{ minHeight:'100vh', display:'flex', alignItems:'center', justifyContent:'center', background:'linear-gradient(135deg,#0f2a0a,#1a3a14)', fontFamily:'sans-serif', padding:'24px', boxSizing:'border-box' }}>
         <div style={{ background:'#fff', borderRadius:'16px', padding:'32px 24px', width:'100%', maxWidth:'380px', boxShadow:'0 20px 60px rgba(0,0,0,0.3)', boxSizing:'border-box' }}>
           <div style={{ marginBottom:'24px', textAlign:'center' }}>
-            <Image src="/logo-final.png" alt="XPMO AI" width={160} height={56} style={{ objectFit:'contain', height:'auto', margin:'0 auto 12px', maxWidth:'100%' }} />
+            <Image src="/xpmoai-brand-2027.png" alt="XPMO AI" width={160} height={56} style={{ objectFit:'contain', height:'auto', margin:'0 auto 12px', maxWidth:'100%' }} />
             <div style={{ fontWeight:700, fontSize:'19px', color:'#1a1a1a' }}>Admin Access</div>
             <div style={{ fontSize:'13px', color:'#6b7280', marginTop:'4px' }}>Beta Access Control Panel</div>
           </div>
@@ -262,7 +262,7 @@ export default function AdminPage() {
       {/* Header */}
       <div style={{ background:'linear-gradient(135deg,#1E3D1A,#2D5A27)', padding:'16px 32px', display:'flex', alignItems:'center', justifyContent:'space-between' }}>
         <div style={{ display:'flex', alignItems:'center', gap:'16px' }}>
-          <Image src="/logo-final.png" alt="XPMO AI" width={120} height={44} style={{ objectFit:'contain', filter:'brightness(10)' }} />
+          <Image src="/xpmoai-brand-2027.png" alt="XPMO AI" width={120} height={44} style={{ objectFit:'contain', filter:'brightness(10)' }} />
           <div style={{ color:'rgba(255,255,255,0.7)', fontSize:'13px' }}>│ Beta Access Control</div>
         </div>
         <div style={{ display:'flex', gap:'12px', alignItems:'center' }}>
