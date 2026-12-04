@@ -962,3 +962,19 @@ body:has(.xpmo-dashboard-landing) header button[aria-label$="navigation panel"] 
 [data-theme="dark"] [stroke="#8b1a1a"],
 [data-theme="dark"] [fill="#8B1A1A"],
 [data-theme="dark"] [fill="#8b1a1a"] { stroke: #8B5CF6 !important; fill: #8B5CF6 !important; }
+
+
+/* Dark mode support palette for the live executive and finance workspaces. */
+[data-theme="dark"] .v13-dashboard [class~="text-[#821337]"],
+[data-theme="dark"] .v13-dashboard [class~="text-[#8a1538]"] { color: #E5E7EB !important; }
+[data-theme="dark"] .v13-dashboard [class~="bg-[#8a1538]"] { background-color: #3B82F6 !important; color: #FFFFFF !important; }
+[data-theme="dark"] .v13-dashboard [class~="border-[#8a1538]"] { border-color: #4B5563 !important; }
+[data-theme="dark"] .v13-dashboard [class~="text-[#237B8B]"] { color: #3B82F6 !important; }
+[data-theme="dark"] .v13-dashboard [class~="text-[#145466]"] { color: #E5E7EB !important; }
+[data-theme="dark"] .v13-dashboard [class~="bg-[#f8e9ee]"],
+[data-theme="dark"] .v13-dashboard [class~="bg-[#f7eaf0]"] { background-color: #192619 !important; }
+[data-theme="dark"] .v13-reporting [class~="bg-[#172B45]"] { background-color: #1A2A1A !important; }
+[data-theme="dark"] .v13-reporting [class~="text-[#172B45]"] { color: #E5E7EB !important; }
+[data-theme="dark"] .v13-reporting [class~="bg-[#752C47]"] { background-color: #3B82F6 !important; color: #FFFFFF !important; }
+[data-theme="dark"] .v13-reporting [class~="text-[#752C47]"] { color: #3B82F6 !important; }
+[data-theme="dark"] .v13-reporting [class~="text-[#d4b36a]"] { color: #F2B400 !important; }
