@@ -148,7 +148,7 @@ export default function RegisterPage() {
         </div>
 
         <div className="relative z-10 text-xs" style={{ color: 'rgba(255,255,255,0.35)' }}>
-          © 2024 ZALBASIREPPM PTY LTD · Australia · UAE · KSA
+          © 2027 ZALBASIREPPM PTY LTD · Australia · UAE · KSA
         </div>
       </div>
 
